@@ -1,0 +1,6 @@
+# tested with Python 3.13, numpy 2.5.3 and matplotlib 3.11.2
+numpy
+matplotlib
+# only for code/calculations/dry_feed_phase_check.py:
+# scipy
+# thermo

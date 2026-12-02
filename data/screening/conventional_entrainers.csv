@@ -1,0 +1,88 @@
+solvent,smiles,class
+ethylene glycol,OCCO,glycols and polyols
+glycerol,OCC(O)CO,glycols and polyols
+"1,2-propanediol",CC(O)CO,glycols and polyols
+diethylene glycol,OCCOCCO,glycols and polyols
+"1,3-propanediol",OCCCO,glycols and polyols
+"1,4-butanediol",OCCCCO,glycols and polyols
+"2,3-butanediol",CC(O)C(C)O,glycols and polyols
+triethylene glycol,OCCOCCOCCO,glycols and polyols
+tetraethylene glycol,OCCOCCOCCOCCO,glycols and polyols
+dipropylene glycol,CC(O)COC(C)CO,glycols and polyols
+hexylene glycol,CC(O)CC(C)(C)O,glycols and polyols
+1-butanol,CCCCO,alcohols
+2-butanol,CCC(C)O,alcohols
+isobutanol,CC(C)CO,alcohols
+1-pentanol,CCCCCO,alcohols
+isoamyl alcohol,CC(C)CCO,alcohols
+1-hexanol,CCCCCCO,alcohols
+2-ethylhexanol,CCCCC(CC)CO,alcohols
+cyclohexanol,OC1CCCCC1,alcohols
+benzyl alcohol,OCc1ccccc1,alcohols
+furfuryl alcohol,OCc1ccco1,alcohols
+2-methoxyethanol,COCCO,glycol ethers
+2-ethoxyethanol,CCOCCO,glycol ethers
+2-butoxyethanol,CCCCOCCO,glycol ethers
+1-methoxy-2-propanol,COCC(C)O,glycol ethers
+1-ethoxy-2-propanol,CCOCC(C)O,glycol ethers
+1-butoxy-2-propanol,CCCCOCC(C)O,glycol ethers
+diethylene glycol monomethyl ether,COCCOCCO,glycol ethers
+diethylene glycol monoethyl ether,CCOCCOCCO,glycol ethers
+diethylene glycol monobutyl ether,CCCCOCCOCCO,glycol ethers
+dipropylene glycol methyl ether,COCC(C)OCC(C)O,glycol ethers
+2-phenoxyethanol,OCCOc1ccccc1,glycol ethers
+1-phenoxy-2-propanol,CC(O)COc1ccccc1,glycol ethers
+diglyme,COCCOCCOC,glymes and other ethers
+triglyme,COCCOCCOCCOC,glymes and other ethers
+tetraglyme,COCCOCCOCCOCCOC,glymes and other ethers
+diethylene glycol diethyl ether,CCOCCOCCOCC,glymes and other ethers
+di-n-butyl ether,CCCCOCCCC,glymes and other ethers
+anisole,COc1ccccc1,glymes and other ethers
+diphenyl ether,c1ccc(Oc2ccccc2)cc1,glymes and other ethers
+"1,4-dioxane",C1COCCO1,glymes and other ethers
+methyl isobutyl ketone,CC(C)CC(C)=O,ketones
+cyclohexanone,O=C1CCCCC1,ketones
+cyclopentanone,O=C1CCCC1,ketones
+acetophenone,CC(=O)c1ccccc1,ketones
+isophorone,CC1=CC(=O)CC(C)(C)C1,ketones
+diisobutyl ketone,CC(C)CC(=O)CC(C)C,ketones
+2-heptanone,CCCCCC(C)=O,ketones
+n-butyl acetate,CCCCOC(C)=O,esters
+isoamyl acetate,CC(C)CCOC(C)=O,esters
+propylene glycol methyl ether acetate,COCC(C)OC(C)=O,esters
+ethyl lactate,CCOC(=O)C(C)O,esters
+dimethyl succinate,COC(=O)CCC(=O)OC,esters
+diethyl phthalate,CCOC(=O)c1ccccc1C(=O)OCC,esters
+dimethyl phthalate,COC(=O)c1ccccc1C(=O)OC,esters
+diethyl oxalate,CCOC(=O)C(=O)OCC,esters
+triacetin,CC(=O)OCC(COC(C)=O)OC(C)=O,esters
+ethylene carbonate,O=C1OCCO1,carbonates and lactones
+propylene carbonate,CC1COC(=O)O1,carbonates and lactones
+gamma-butyrolactone,O=C1CCCO1,carbonates and lactones
+N-methyl-2-pyrrolidone,CN1CCCC1=O,amides
+"N,N-dimethylformamide",CN(C)C=O,amides
+"N,N-dimethylacetamide",CC(=O)N(C)C,amides
+N-formylmorpholine,O=CN1CCOCC1,amides
+N-methylformamide,CNC=O,amides
+formamide,NC=O,amides
+dimethyl sulfoxide,CS(C)=O,sulfur compounds
+sulfolane,O=S1(=O)CCCC1,sulfur compounds
+benzonitrile,N#Cc1ccccc1,nitriles and nitro compounds
+adiponitrile,N#CCCCCC#N,nitriles and nitro compounds
+nitrobenzene,O=[N+]([O-])c1ccccc1,nitriles and nitro compounds
+toluene,Cc1ccccc1,hydrocarbons
+o-xylene,Cc1ccccc1C,hydrocarbons
+m-xylene,Cc1cccc(C)c1,hydrocarbons
+p-xylene,Cc1ccc(C)cc1,hydrocarbons
+ethylbenzene,CCc1ccccc1,hydrocarbons
+mesitylene,Cc1cc(C)cc(C)c1,hydrocarbons
+cumene,CC(C)c1ccccc1,hydrocarbons
+tetralin,c1ccc2c(c1)CCCC2,hydrocarbons
+n-octane,CCCCCCCC,hydrocarbons
+n-decane,CCCCCCCCCC,hydrocarbons
+methylcyclohexane,CC1CCCCC1,hydrocarbons
+chlorobenzene,Clc1ccccc1,chlorinated aromatics
+o-dichlorobenzene,Clc1ccccc1Cl,chlorinated aromatics
+phenol,Oc1ccccc1,phenols
+m-cresol,Cc1cccc(O)c1,phenols
+furfural,O=Cc1ccco1,aldehydes

@@ -1,0 +1,9 @@
+quantity,value,source
+"methanol charged, mmol",100.0,"Honda 2013, Table 1 entry 1"
+"2-cyanopyridine charged, mmol",50,"Honda 2013, Table 1 entry 1"
+picolinamide yield on nitrile,0.946,"Honda 2013, Table 1 entry 1"
+"water taken up, mmol",47.3,0.946 x 50
+"methyl picolinate, mmol",1.2,"Honda 2013, text p. 1341 (Table 1: 1.18 % of the nitrile, 0.59 mmol)"
+DMC equilibrium yield without nitrile,0.0032,"Honda 2013, Table 1 entry 10"
+smallest methanol/water ratio,623.0,"1/sqrt(K), K = n_DMC n_W / n_M^2 at equilibrium"
+selectivity bound,24556.6,ratio x water taken up / methyl picolinate

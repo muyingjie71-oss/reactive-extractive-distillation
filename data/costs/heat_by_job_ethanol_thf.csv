@@ -1,0 +1,29 @@
+feed_water_mol_pct,job,DMSO_kW,RED_kW
+1,First column,1077.3,1693.2
+1,Alcohol column,1133.2,934.4
+1,Water removal,243.3,120.9
+1,Total,2453.8,2748.5
+2,First column,1111.8,1702.6
+2,Alcohol column,1233.8,907.3
+2,Water removal,275.1,241.9
+2,Total,2620.6,2851.8
+3,First column,1076.2,1633.8
+3,Alcohol column,1285.6,939.1
+3,Water removal,315.9,363.0
+3,Total,2677.8,2935.9
+5,First column,1075.7,1579.3
+5,Alcohol column,1317.5,939.3
+5,Water removal,315.9,605.1
+5,Total,2709.1,3123.7
+10,First column,1017.5,1455.5
+10,Alcohol column,1280.4,930.1
+10,Water removal,359.8,1210.0
+10,Total,2657.7,3595.7
+20,First column,930.6,1228.6
+20,Alcohol column,1150.6,906.6
+20,Water removal,447.6,2419.4
+20,Total,2528.8,4554.6
+34,First column,788.1,973.1
+34,Alcohol column,989.9,867.6
+34,Water removal,563.5,4111.6
+34,Total,2341.5,5952.3

@@ -1,0 +1,6 @@
+alcohol_water,product_as_entrainer,mixtures,dry_feed_only
+azeotrope,worse,"1,4-dioxane/ethanol | 1,4-dioxane/isopropanol | ethanol/THF | ethanol/tert-butanol | isopropanol/THF",
+azeotrope,no product,ethanol/isopropanol,
+azeotrope,better,none found,benzene/n-propanol | diisopropyl ether/isopropanol | n-butanol/toluene
+no azeotrope,worse,methanol/THF,
+no azeotrope,better,acetone/methanol,

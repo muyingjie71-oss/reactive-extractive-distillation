@@ -1,0 +1,56 @@
+label,unit,kind,duty_kW,T_in_C,T_out_C
+PART 1 best open,EDC1,condenser,-756.145,65.95,65.95
+PART 1 best open,EDC1,reboiler,1064.877,118.73,118.73
+PART 1 best open,EDC2,condenser,-811.878,56.65,56.65
+PART 1 best open,EDC2,reboiler,897.176,174.22,174.22
+PART 1 best open,ERC,condenser,-286.236,45.26,45.26
+PART 1 best open,ERC,reboiler,186.776,142.8,142.8
+PART 1b closed,EDC1,condenser,-756.231,65.95,65.95
+PART 1b closed,EDC1,reboiler,1064.938,118.73,118.73
+PART 1b closed,EDC2,condenser,-827.088,56.65,56.65
+PART 1b closed,EDC2,reboiler,912.382,174.2,174.2
+PART 1b closed,ERC,condenser,-286.671,45.34,45.34
+PART 1b closed,ERC,reboiler,187.253,142.8,142.8
+PART 1b closed,COOLD,heater,-266.699,142.8,46.85
+PART 2 walk at 0.9 %,EDC1,condenser,-811.513,65.95,65.95
+PART 2 walk at 0.9 %,EDC1,reboiler,1078.409,115.13,115.13
+PART 2 walk at 0.9 %,EDC2,condenser,-915.526,56.65,56.65
+PART 2 walk at 0.9 %,EDC2,reboiler,1099.022,173.37,173.37
+PART 2 walk at 0.9 %,ERC,condenser,-351.868,48.81,48.81
+PART 2 walk at 0.9 %,ERC,reboiler,239.004,142.8,142.8
+PART 2 walk at 0.9 %,COOLD,heater,-309.835,142.8,46.85
+PART 2 walk at 0.8 %,EDC1,condenser,-812.414,65.95,65.95
+PART 2 walk at 0.8 %,EDC1,reboiler,1079.46,115.14,115.14
+PART 2 walk at 0.8 %,EDC2,condenser,-876.052,56.65,56.65
+PART 2 walk at 0.8 %,EDC2,reboiler,1060.208,173.61,173.61
+PART 2 walk at 0.8 %,ERC,condenser,-347.717,48.22,48.22
+PART 2 walk at 0.8 %,ERC,reboiler,234.088,142.8,142.8
+PART 2 walk at 0.8 %,COOLD,heater,-309.839,142.8,46.85
+PART 2 walk at 0.7 %,EDC1,condenser,-813.318,65.95,65.95
+PART 2 walk at 0.7 %,EDC1,reboiler,1080.514,115.15,115.15
+PART 2 walk at 0.7 %,EDC2,condenser,-830.939,56.65,56.65
+PART 2 walk at 0.7 %,EDC2,reboiler,1015.759,173.85,173.85
+PART 2 walk at 0.7 %,ERC,condenser,-342.786,47.49,47.49
+PART 2 walk at 0.7 %,ERC,reboiler,228.39,142.8,142.8
+PART 2 walk at 0.7 %,COOLD,heater,-309.838,142.8,46.85
+PART 2 walk at 0.6 %,EDC1,condenser,-814.237,65.95,65.95
+PART 2 walk at 0.6 %,EDC1,reboiler,1081.584,115.16,115.16
+PART 2 walk at 0.6 %,EDC2,condenser,-777.665,56.65,56.65
+PART 2 walk at 0.6 %,EDC2,reboiler,963.16,174.1,174.1
+PART 2 walk at 0.6 %,ERC,condenser,-336.726,46.56,46.56
+PART 2 walk at 0.6 %,ERC,reboiler,221.556,142.8,142.8
+PART 2 walk at 0.6 %,COOLD,heater,-309.841,142.8,46.85
+PART 2 walk at 0.575 %,EDC1,condenser,-814.462,65.95,65.95
+PART 2 walk at 0.575 %,EDC1,reboiler,1081.848,115.16,115.16
+PART 2 walk at 0.575 %,EDC2,condenser,-763.631,56.65,56.65
+PART 2 walk at 0.575 %,EDC2,reboiler,949.286,174.16,174.16
+PART 2 walk at 0.575 %,ERC,condenser,-334.994,46.29,46.29
+PART 2 walk at 0.575 %,ERC,reboiler,219.635,142.8,142.8
+PART 2 walk at 0.575 %,COOLD,heater,-309.837,142.8,46.85
+FINAL,EDC1,condenser,-756.231,65.95,65.95
+FINAL,EDC1,reboiler,1064.938,118.73,118.73
+FINAL,EDC2,condenser,-827.088,56.65,56.65
+FINAL,EDC2,reboiler,912.382,174.2,174.2
+FINAL,ERC,condenser,-286.671,45.34,45.34
+FINAL,ERC,reboiler,187.253,142.8,142.8
+FINAL,COOLD,heater,-266.699,142.8,46.85

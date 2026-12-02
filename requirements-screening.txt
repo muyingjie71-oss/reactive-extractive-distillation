@@ -1,0 +1,8 @@
+# for make_screening.py and code/screening/; the results in data/ were computed with these versions
+# (Python 3.13). Other versions of thermo or chemicals may carry other parameters.
+thermo==0.6.1
+chemicals==1.5.2
+rdkit==2026.09.2
+scipy==1.18.1
+pandas==3.0.5
+numpy==2.5.3

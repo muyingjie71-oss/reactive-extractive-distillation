@@ -1,0 +1,25 @@
+label,unit,kind,duty_kW,T_in_C,T_out_C
+part 1 best open,ERDC,condenser,-1547.141,72.99,72.99
+part 1 best open,ERDC,reboiler,1707.932,115.59,115.59
+part 1 best open,SRC,condenser,-599.114,46.72,46.72
+part 1 best open,SRC,reboiler,931.001,224.54,224.54
+part 2,ERDC,condenser,-1547.292,72.99,72.99
+part 2,ERDC,reboiler,1708.019,115.59,115.59
+part 2,SRC,condenser,-599.359,46.72,46.72
+part 2,SRC,reboiler,933.309,224.97,224.97
+part 2,COOL,heater,-474.654,224.97,116.85
+part 3,REGCOL,condenser,-32.326,56.04,56.04
+part 3,REGCOL,reboiler,15.185,226.91,226.91
+part 3,DRYCOL,condenser,0.0,103.07,103.07
+part 3,DRYCOL,reboiler,4.772,210.5,210.5
+part 3,WSTRIP,condenser,0.0,143.23,143.23
+part 3,WSTRIP,reboiler,7.066,144.76,144.76
+part 3,VAP,heater,14.94,222.17,310.0
+part 3,REACT,reactor,14.389,310.0,310.0
+part 3,RCOOL,heater,-7.826,310.0,180.0
+part 3,DCOOL,heater,-0.551,56.04,40.0
+part 3,DEC,heater,-0.004,40.0,40.0
+part 3,DPRE,heater,1.544,40.0,96.0
+part 3,YCOND,heater,-1.553,103.07,40.0
+part 3,WPRE,heater,2.45,40.0,135.0
+part 3,WCOND,heater,-8.333,143.23,40.0

@@ -1,0 +1,7 @@
+quantity,low,high,unit,how
+"required, 0.42% acetylene to 1 ppm, 1% of ethylene lost",830.1,,-,"equation (1), US 6797669 test feed"
+"required, 2% acetylene to 1 ppm, 1% of ethylene lost",985.4,,-,"equation (1), Kohl 1997 p. 1180 (up to about 2%)"
+"effective selectivity, palladium alone, catalyst 1-1, ethylene 30-50%",600.8,1004.1,-,ethylene selectivity 1.5% (US 6797669 Table 2)
+"effective selectivity, palladium-silver, catalyst 2-2, ethylene 30-50%",1660.4,2770.1,-,ethylene selectivity 64.2% (US 6797669 Table 2)
+methanation break-even against pressure-swing adsorption,1.687,6.347,mol%,"z* = (1 - R) y_H2 / nu, R 0.762 (Kohl 1997) to 0.91 (UOP 2025), y_H2 0.75-0.80, nu 3 (CO) to 4 (CO2)"
+hydrogen lost by pressure-swing adsorption,9.0,23.8,%,1 - R

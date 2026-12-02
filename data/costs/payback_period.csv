@@ -1,0 +1,25 @@
+mixture,feed_water_mol_pct,payback_years,DMSO_kUSD,RED_kUSD,RED_to_DMSO,source
+Ethanol/THF,1,3,983.7,983.9,1.0002,costs/tac_by_job_1pct.csv
+Ethanol/THF,1,5,821.7,834.6,1.0157,costs/tac_by_job_1pct.csv
+Ethanol/THF,1,10,700.1,722.6,1.0321,costs/tac_by_job_1pct.csv
+Acetone/methanol,1,3,893.0,898.6,1.0063,costs/tac_by_job_1pct.csv
+Acetone/methanol,1,5,736.6,751.0,1.0195,costs/tac_by_job_1pct.csv
+Acetone/methanol,1,10,619.3,640.2,1.0338,costs/tac_by_job_1pct.csv
+Ethanol/THF,2,3,1021.0,1039.0,1.0176,costs/heat_and_cost_parts.csv (rounded parts)
+Ethanol/THF,2,5,858.6,881.4,1.0266,costs/heat_and_cost_parts.csv (rounded parts)
+Ethanol/THF,2,10,736.8,763.2,1.0358,costs/heat_and_cost_parts.csv (rounded parts)
+Ethanol/THF,3,3,1036.0,1076.4,1.039,costs/heat_and_cost_parts.csv (rounded parts)
+Ethanol/THF,3,5,874.0,911.2,1.0426,costs/heat_and_cost_parts.csv (rounded parts)
+Ethanol/THF,3,10,752.5,787.3,1.0462,costs/heat_and_cost_parts.csv (rounded parts)
+Ethanol/THF,5,3,1035.0,1158.8,1.1196,costs/heat_and_cost_parts.csv (rounded parts)
+Ethanol/THF,5,5,876.2,981.6,1.1203,costs/heat_and_cost_parts.csv (rounded parts)
+Ethanol/THF,5,10,757.1,848.7,1.121,costs/heat_and_cost_parts.csv (rounded parts)
+Ethanol/THF,10,3,1001.0,1369.8,1.3684,costs/heat_and_cost_parts.csv (rounded parts)
+Ethanol/THF,10,5,850.6,1162.6,1.3668,costs/heat_and_cost_parts.csv (rounded parts)
+Ethanol/THF,10,10,737.8,1007.2,1.3651,costs/heat_and_cost_parts.csv (rounded parts)
+Ethanol/THF,20,3,952.0,1722.1,1.8089,costs/heat_and_cost_parts.csv (rounded parts)
+Ethanol/THF,20,5,808.8,1435.7,1.7751,costs/heat_and_cost_parts.csv (rounded parts)
+Ethanol/THF,20,10,701.4,1220.9,1.7407,costs/heat_and_cost_parts.csv (rounded parts)
+Ethanol/THF,34,3,888.0,2200.9,2.4785,costs/heat_and_cost_parts.csv (rounded parts)
+Ethanol/THF,34,5,748.8,1845.3,2.4643,costs/heat_and_cost_parts.csv (rounded parts)
+Ethanol/THF,34,10,644.4,1578.6,2.4497,costs/heat_and_cost_parts.csv (rounded parts)

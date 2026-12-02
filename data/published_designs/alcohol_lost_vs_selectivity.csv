@@ -1,0 +1,27 @@
+design,selectivity,alcohol_lost_pct_of_feed_alcohol,water_conversion_pct
+ethanol/THF design,10000.0,0.0977,99.799
+ethanol/THF design,3333.0,0.2795,99.665
+ethanol/THF design,1000.0,0.8101,99.204
+ethanol/THF design,333.3,1.9881,98.069
+ethanol/THF design,100.0,4.9982,95.147
+ethanol/THF design,33.33,10.6697,89.643
+ethanol/THF design,10.0,21.4779,79.154
+ethanol/THF design,3.333,35.0915,65.941
+ethanol/THF design,1.0,51.5128,50.003
+ethanol/THF design,0.4348,62.3245,39.506
+acetonitrile/isopropanol design,10000.0,0.118,99.907
+acetonitrile/isopropanol design,3333.0,0.311,99.765
+acetonitrile/isopropanol design,1000.0,0.8671,99.348
+acetonitrile/isopropanol design,333.3,2.1241,98.405
+acetonitrile/isopropanol design,100.0,5.327,96.004
+acetonitrile/isopropanol design,33.33,11.3707,91.472
+acetonitrile/isopropanol design,10.0,23.0764,82.693
+acetonitrile/isopropanol design,3.333,38.3087,71.268
+acetonitrile/isopropanol design,1.0,57.4089,56.941
+acetonitrile/isopropanol design,0.4348,69.9521,47.536
+ethanol/tert-butanol design,10000.0,0.0519,99.852
+ethanol/tert-butanol design,3333.0,0.1371,99.784
+ethanol/tert-butanol design,1000.0,0.3631,99.555
+ethanol/tert-butanol design,333.3,0.8418,99.012
+ethanol/tert-butanol design,100.0,2.0275,97.634
+ethanol/tert-butanol design,33.33,4.2116,95.086

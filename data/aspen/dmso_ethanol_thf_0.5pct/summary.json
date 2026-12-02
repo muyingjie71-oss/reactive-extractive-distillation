@@ -1,0 +1,25 @@
+{
+ "water": 0.005,
+ "status": "closed",
+ "design": "EF1 60 NF1 17 EF2 8 NF2 33 NF3 9",
+ "RR1": 0.8262,
+ "RR2": 0.4713,
+ "RR3": 69.8844,
+ "x_thf": 0.996,
+ "x_et": 0.995,
+ "x_w": 0.925425,
+ "x_dmso_d1": 3.8e-07,
+ "x_dmso_d2": 0.0,
+ "makeup": 0.0,
+ "dmso_loss": 0.000186,
+ "heat_in": 2164.57,
+ "heat_out": -2136.69,
+ "QR_EDC1": 1064.94,
+ "QR_EDC2": 912.38,
+ "QR_ERC": 187.25,
+ "by_utility": {
+  "LP steam (160 C)": 1064.94,
+  "HP steam (254 C)": 912.38,
+  "MP steam (184 C)": 187.25
+ }
+}

@@ -1,0 +1,23 @@
+key,value,unit,how,source
+acetylene_S_Pd_51C,318.9,-,S = (k4/k7) K2 K5,"Urmes 2019, Catalysts 9, 180, Table 5 (Pd/alpha-Al2O3, single-site model)"
+acetylene_S_Pd_62C,295.3,-,S = (k4/k7) K2 K5,"Urmes 2019, Catalysts 9, 180, Table 5 (Pd/alpha-Al2O3, single-site model)"
+acetylene_S_required,985.4,-,"ln(1-X)/ln(1-L), 2% -> 1 ppm, L = 1%",Kley 2023 (2% -> 1 ppm); L = 1% our target
+acetylene_ethylene_lost_Pd_51C_pct,3.06,%,L = 1 - (1-X)^(1/S),"Urmes 2019, Catalysts 9, 180, Table 5 (Pd/alpha-Al2O3, single-site model)"
+acetylene_ethylene_lost_Pd_62C_pct,3.3,%,L = 1 - (1-X)^(1/S),"Urmes 2019, Catalysts 9, 180, Table 5 (Pd/alpha-Al2O3, single-site model)"
+o2_deaerator_vent_cost,0.0102-0.0408,US$/t feedwater,v h_v p,Spirax Sarco (vent 0.5-2 kg/t); Turton 2018 (steam)
+o2_sulfite_solids_added,9.0,kg/kg O2,2 Na2SO4/O2 + excess sulfite,stoichiometry
+o2_sulfite_cost_shell_10bar,5.0-29.5,US$/kg O2,dose x price + blowdown kg x dh x lost x p,Spirax Sarco 2007; Harrell 2002; IMARC 2025; IAPWS-IF97
+o2_sulfite_cost_shell_10bar_per_kmol,159-943,US$/kmol O2,x 32 kg/kmol,
+o2_breakeven_shell_10bar,0.35-8.2,ppm (mg/kg),vent cost per t / sulfite cost per g O2,this calculation
+o2_sulfite_cost_watertube_900_1200psig,9.8-183.0,US$/kg O2,dose x price + blowdown kg x dh x lost x p,Spirax Sarco 2007; Harrell 2002; IMARC 2025; IAPWS-IF97
+o2_sulfite_cost_watertube_900_1200psig_per_kmol,314-5855,US$/kmol O2,x 32 kg/kmol,
+o2_breakeven_watertube_900_1200psig,0.06-4.2,ppm (mg/kg),vent cost per t / sulfite cost per g O2,this calculation
+h2s_gri_sulfur_load,11.6,kg S/day,16 MMscfd x 19 ppmv,GRI 1995 (OSTI 146216)
+h2s_gri_cost_per_kmol,2064-2845,US$/kmol H2S,"US$0.037-0.051 per Mscf x 16,000 Mscf/d / kmol removed",GRI 1995 (OSTI 146216)
+h2s_kn_scavenger_range_load,4-383,kg S/day,"10 MMscfd x 10-1,000 ppm","Kohl and Nielsen 1997, p. 1297"
+mtbe_S_required_999_1pct,687.3,-,"ln(1-X)/ln(1-L), X = 99.9 % of the isobutene, L = 1 % of the linear butenes",our target
+mtbe_vila_51C_r_max,0.000453,mol/mol,largest methyl sec-butyl ether / MTBE at 51 C with methanol in excess (r 1.24-3.49),"Vila 1994 (Appl. Catal. A 117, L99), Table 1"
+mtbe_vila_lambda_min,0.509,mol/mol,"linear butenes per isobutene, least (28 wt% against 55 wt%)","Vila 1994 (Appl. Catal. A 117, L99), Table 1, section 2"
+mtbe_vila_51C_S_lower_bound,1123.0,-,S >= (1 - r/lambda) lambda/r for any isobutene conversion,"Vila 1994 (Appl. Catal. A 117, L99), Table 1 + equation (1)"
+mtbe_vila_82C_r,0.006-0.023,mol/mol,methyl sec-butyl ether / MTBE at 82 C,"Vila 1994, Table 2"
+mtbe_vila_82C_over_51C,13-51,-,ratio at 82 C over the largest at 51 C,Vila 1994

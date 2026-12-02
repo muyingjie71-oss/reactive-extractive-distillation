@@ -1,0 +1,7 @@
+mixture,feed_water_mol_pct,job,DMSO_total_kUSD_per_yr,DMSO_equipment,DMSO_heat_and_cooling,DMSO_catalyst,DMSO_hot_utility_kW,RED_total_kUSD_per_yr,RED_equipment,RED_heat_and_cooling,RED_catalyst,RED_hot_utility_kW,RED_minus_DMSO_kUSD_per_yr
+Ethanol/THF,1,First column,368.3,131.4,236.9,0.0,1020.3,492.1,186.8,297.6,7.7,1258.2,123.8
+Ethanol/THF,1,Alcohol column,476.1,198.1,277.9,0.0,1133.2,373.3,100.9,272.4,0.0,934.4,-102.8
+Ethanol/THF,1,Water removal,139.4,75.6,63.8,0.0,243.3,118.5,85.6,31.3,1.6,120.9,-20.9
+Acetone/methanol,1,First column,444.6,194.3,250.2,0.0,1070.5,356.9,161.8,180.8,14.3,749.8,-87.7
+Acetone/methanol,1,Alcohol column,339.8,134.0,205.8,0.0,702.6,423.4,121.7,301.7,0.0,1041.5,83.6
+Acetone/methanol,1,Water removal,108.7,62.7,46.0,0.0,177.9,118.3,85.6,31.1,1.6,119.9,9.6

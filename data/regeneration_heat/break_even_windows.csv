@@ -1,0 +1,8 @@
+scavenger,q_ethanol_THF_kJ_per_mol,q_acetone_methanol_kJ_per_mol,largest_feed_water_ethanol_THF_pct,largest_feed_water_acetone_methanol_pct,whole_flowsheet_after_heat_integration_ethanol_THF_pct
+"thermodynamic minimum, regenerator 310 C",59.9,59.8,34.5,26.0,
+"thermodynamic minimum, regenerator 244 C",66.1,63.4,28.2,22.8,
+"thermodynamic minimum, regenerator 174 C",103.1,93.2,13.4,11.2,
+"thermodynamic minimum, regenerator 150 C",134.7,116.1,9.3,8.1,
+"thermodynamic minimum, regenerator 150 C, 0.1 bar",88.2,78.9,17.0,14.9,
+"2-cyanopyridine, reaction heat only",104,104,13.3,9.5,22.7
+"2-cyanopyridine, as designed",435,435,2.4,1.6,6.0

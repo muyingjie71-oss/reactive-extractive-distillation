@@ -1,0 +1,7 @@
+marker,kind,selectivity_from,selectivity_to,selectivity,source
+"ethylene oxide, measured",band,0.4400,1.0,,"methanol 2.5/(2 x 0.55) = 2.27 without catalyst (Weibull 1954), ethanol about 1 with acid (Brown 1960), Supplementary Table 3"
+one stage requirement,line,,,6212,"ln(1 - L) / ln(1 - X), X = 0.998, L = 0.001"
+"2-cyanopyridine, alcohol reaction not detected","lower bound, arrow to the right",,,24557,"Honda 2013: methanol/water >= 623 (DMC equilibrium yield 0.32 % without nitrile), 47.3 mmol water taken up, all 1.2 mmol methyl picolinate counted as nitrile product"
+acetonitrile/isopropanol design: selectivity at 0.1 % alcohol lost,point (caption),,,12018.0,"log interpolation of the Aspen points at S = 12,000 and 15,000 (aspen/acetonitrile_isopropanol_high_selectivity)"
+ethanol/THF design: selectivity at 0.1 % alcohol lost,point (caption),,,9760.0,log interpolation of the Aspen points
+ethanol/tert-butanol design: selectivity at 0.1 % alcohol lost,point (caption),,,4760.0,log interpolation of the Aspen points

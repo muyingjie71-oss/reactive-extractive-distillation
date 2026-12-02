@@ -1,0 +1,28 @@
+{
+  "title": "Reactive extractive distillation: data and code",
+  "upload_type": "dataset",
+  "description": "<p>Data and code for the paper <em>Reactive extractive distillation needs near-perfect reagent selectivity and almost dry feeds</em>.</p><p>Reactive extractive distillation (RED) removes the water of a solvent mixture with a reagent that consumes it, in place of the recovery column of extractive distillation. The record holds the numbers behind every figure and table of the paper, the Aspen Plus V14 results they come from, the Python scripts that screen amides and conventional entrainers with two UNIFAC models, the scripts that compute the derived numbers (costs, selectivity bounds and minimum heats of regeneration) and the scripts that draw the figures.</p><p>Code: MIT licence. Data and figures: CC BY 4.0.</p>",
+  "creators": [
+    {
+      "name": "Liu, Congchao",
+      "affiliation": "School of Chemical Engineering, East China University of Science and Technology"
+    },
+    {
+      "name": "Mu, Yingjie",
+      "affiliation": "Applied Chemistry Program, Graduate School of Science and Technology, Meiji University"
+    }
+  ],
+  "keywords": [
+    "reactive extractive distillation",
+    "extractive distillation",
+    "water removal",
+    "selectivity",
+    "process design",
+    "total annual cost",
+    "Aspen Plus",
+    "solvent screening"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng"
+}

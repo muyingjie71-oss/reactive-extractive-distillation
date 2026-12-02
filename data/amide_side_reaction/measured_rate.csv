@@ -1,0 +1,13 @@
+feed_water_mol_pct,marker,rho,selectivity,ethanol_lost_pct,note
+1,largest ratio the column tolerates (0.1 % ethanol),9.475e-07,1055000.0,0.1,"Aspen, log interpolation"
+1,"measured rate, low",1.887e-07,5298000.0,0.02617,"linear estimate 0.02663 %, NH3 in THF 0.0261 %, THF 99.5933 %"
+1,"measured rate, central",2.265e-06,441500.0,0.2652,"linear estimate 0.3195 %, NH3 in THF 0.2645 %, THF 99.476 %"
+1,"measured rate, high",4.53e-06,220800.0,0.4774,"linear estimate 0.639 %, NH3 in THF 0.4761 %, THF 99.3127 %"
+2,largest ratio the column tolerates (0.1 % ethanol),1.055e-06,947700.0,0.1,"Aspen, log interpolation"
+2,"measured rate, low",1.828e-07,5471000.0,0.02253,"linear estimate 0.02303 %, NH3 in THF 0.02247 %, THF 99.5899 %"
+2,"measured rate, central",2.193e-06,455900.0,0.2297,"linear estimate 0.2763 %, NH3 in THF 0.229 %, THF 99.4581 %"
+2,"measured rate, high",4.387e-06,228000.0,0.4207,"linear estimate 0.5527 %, NH3 in THF 0.4195 %, THF 99.3033 %"
+3,largest ratio the column tolerates (0.1 % ethanol),9.063e-07,1103000.0,0.1,"Aspen, log interpolation"
+3,"measured rate, low",1.931e-07,5179000.0,0.02853,"linear estimate 0.02901 %, NH3 in THF 0.02845 %, THF 99.5939 %"
+3,"measured rate, central",2.317e-06,431600.0,0.2854,"linear estimate 0.3482 %, NH3 in THF 0.2846 %, THF 99.4748 %"
+3,"measured rate, high",4.634e-06,215800.0,0.5086,"linear estimate 0.6964 %, NH3 in THF 0.5072 %, THF 99.3017 %"

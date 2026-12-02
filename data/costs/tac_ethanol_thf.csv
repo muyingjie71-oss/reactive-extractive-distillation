@@ -1,0 +1,9 @@
+feed_water_mol_pct,DMSO_kUSD_per_yr,RED_kUSD_per_yr,RED_to_DMSO,sensitivity_low,sensitivity_high,note
+0.5,887.3,960.2,1.082,,,RED: the design for 1 mol% run at 0.5 mol%; DMSO process designed anew; costs/tac_recomputed.csv
+1,983.8,983.9,1.0,0.994,1.077,
+2,1021.4,1038.9,1.017,1.011,1.098,
+3,1035.8,1075.9,1.039,1.033,1.123,
+5,1034.7,1158.6,1.120,,,"DMSO loop closed; TAC at 1 mol% plus the recomputed change, costs/tac_dmso_5pct.csv"
+10,1001.7,1369.8,1.367,,,
+20,952.1,1722.8,1.809,,,
+34,888.1,2200.8,2.478,,,

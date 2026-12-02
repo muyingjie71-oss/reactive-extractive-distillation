@@ -1,0 +1,41 @@
+pair,group,published_RED,good_products,best_product,ratio,ratio_both,amide_needs_less,amide_needs_less_both_models,water_a,water_b,water,q_hetero_kJ_per_mol,verdict
+phenol / pyridine,main,False,28,pyrazinecarbonitrile -> NC(=O)c1cnccn1,1.188807235726399,,False,False,phenol: partial,pyridine: homogeneous,maybe decantable,,amide needs more entrainer
+benzene / n-propanol,main,True,13,2-pyridylacetonitrile -> NC(=O)Cc1ccccn1,0.9636407416325553,0.9487908961593171,True,True,benzene: immiscible,n-propanol: homogeneous,decantable,113,water decantable
+"1,4-dioxane / isopropanol",main,False,12,3-pyridylacetonitrile -> NC(=O)Cc1cccnc1,2.041586998087954,,False,False,"1,4-dioxane: homogeneous",isopropanol: homogeneous,homogeneous,,amide needs more entrainer
+n-butanol / toluene,main,True,12,3-pyridylacetonitrile -> NC(=O)Cc1cccnc1,0.829112940810937,0.829112940810937,True,True,n-butanol: hetero,toluene: immiscible,decantable,54;66,water decantable
+"1,4-dioxane / ethanol",main,True,10,COc1cc(C#N)cc(OC)c1 -> COc1cc(OC)cc(C(N)=O)c1,3.589473684210527,,False,False,"1,4-dioxane: homogeneous",ethanol: homogeneous,homogeneous,,amide needs more entrainer
+chloroform / ethanol,main,False,9,2-cyanopyridine -> NC(=O)c1ccccn1,1.6136200716845879,,False,False,chloroform: immiscible,ethanol: homogeneous,decantable,,amide needs more entrainer
+ethanol / tetrahydrofuran,main,True,9,2-cyanopyridine -> NC(=O)c1ccccn1,1.3886320369866734,,False,False,ethanol: homogeneous,tetrahydrofuran: homogeneous,homogeneous,,amide needs more entrainer
+ethyl acetate / isopropanol,main,True,8,cyclopropanecarbonitrile -> NC(=O)C1CC1,1.4762868060238254,0.9814704124327557,False,True,ethyl acetate: hetero,isopropanol: homogeneous,decantable,115,water decantable
+dipropyl ether / isopropanol,main,False,7,acetonitrile -> CC(N)=O,1.400282386163078,,False,False,dipropyl ether: immiscible,isopropanol: homogeneous,decantable,,amide needs more entrainer
+ethanol / ethyl tert-butyl ether,main,False,7,acetonitrile -> CC(N)=O,1.3668893129770994,,False,False,ethanol: homogeneous,ethyl tert-butyl ether: immiscible,decantable,,amide needs more entrainer
+methanol / methyl acetate,main,False,7,propionitrile -> CCC(N)=O,1.5374093264248703,1.1787700619736214,False,False,methanol: homogeneous,methyl acetate: partial,maybe decantable,,amide needs more entrainer
+diisopropyl ether / isopropanol,main,True,6,acetonitrile -> CC(N)=O,0.8864653243847875,,True,False,diisopropyl ether: immiscible,isopropanol: homogeneous,decantable,,water decantable
+methanol / methyl tert-butyl ether,main,False,6,acetonitrile -> CC(N)=O,1.169127988748242,,False,False,methanol: homogeneous,methyl tert-butyl ether: partial,maybe decantable,,amide needs more entrainer
+ethyl propionate / n-propanol,main,False,5,3-pyridylacetonitrile -> NC(=O)Cc1cccnc1,1.1477467952953613,0.8267491670633031,False,True,ethyl propionate: partial,n-propanol: homogeneous,maybe decantable,,water may be decantable
+n-propanol / n-propyl acetate,main,False,3,2-cyanopyridine -> NC(=O)c1ccccn1,1.4472328622374848,1.3318342044487659,False,False,n-propanol: homogeneous,n-propyl acetate: partial,maybe decantable,,amide needs more entrainer
+benzene / isopropanol,main,True,2,acetonitrile -> CC(N)=O,1.4999350058494738,1.4999350058494738,False,False,benzene: immiscible,isopropanol: homogeneous,decantable,113,amide needs more entrainer
+ethanol / ethyl acetate,main,True,2,2-cyanopyridine -> NC(=O)c1ccccn1,1.4564136559496192,0.9900856241550247,False,True,ethanol: homogeneous,ethyl acetate: hetero,decantable,115,water decantable
+methanol / tetrahydrofuran,main,True,2,acetonitrile -> CC(N)=O,1.3299413781661318,,False,False,methanol: homogeneous,tetrahydrofuran: homogeneous,homogeneous,,amide needs more entrainer
+butanone / ethyl acetate,main,False,1,epichlorohydrin -> OCC(O)CCl,1.3460164171897633,1.3460164171897633,False,False,butanone: partial,ethyl acetate: hetero,decantable,115,amide needs more entrainer
+butanone / isopropanol,main,False,1,cyclopropanecarbonitrile -> NC(=O)C1CC1,1.5413514553147838,1.3284340811139352,False,False,butanone: partial,isopropanol: homogeneous,maybe decantable,,amide needs more entrainer
+dimethyl carbonate / ethanol,main,False,1,acetonitrile -> CC(N)=O,1.9732316227461861,,False,False,dimethyl carbonate: hetero,ethanol: homogeneous,decantable,,amide needs more entrainer
+ethanol / toluene,main,False,1,2-phenylpropionitrile -> CC(C(N)=O)c1ccccc1,2.8107355864811137,2.8107355864811137,False,False,ethanol: homogeneous,toluene: immiscible,decantable,66,amide needs more entrainer
+isopropanol / isopropyl acetate,main,False,1,2-cyanopyridine -> NC(=O)c1ccccn1,2.047214076246335,2.047214076246335,False,False,isopropanol: homogeneous,isopropyl acetate: partial,maybe decantable,,amide needs more entrainer
+benzene / tert-butanol,main,False,0,,,,False,False,benzene: immiscible,tert-butanol: homogeneous,decantable,113,amide needs more entrainer
+butanone / ethanol,main,True,0,,,,False,False,butanone: partial,ethanol: homogeneous,maybe decantable,,amide needs more entrainer
+cyclohexane / isopropanol,main,True,0,,,,False,False,cyclohexane: immiscible,isopropanol: homogeneous,decantable,,amide needs more entrainer
+cyclohexane / tert-butanol,main,False,0,,,,False,False,cyclohexane: immiscible,tert-butanol: homogeneous,decantable,,amide needs more entrainer
+diethoxymethane / ethanol,main,False,0,,,,False,False,diethoxymethane: partial,ethanol: homogeneous,maybe decantable,,amide needs more entrainer
+dimethyl carbonate / methanol,main,False,0,,,,False,False,dimethyl carbonate: hetero,methanol: homogeneous,decantable,,amide needs more entrainer
+ethyl acetate / methanol,main,True,0,,,,False,False,ethyl acetate: hetero,methanol: homogeneous,decantable,115,amide needs more entrainer
+isopropanol / n-hexane,main,False,0,,,,False,False,isopropanol: homogeneous,n-hexane: immiscible,decantable,,amide needs more entrainer
+methanol / methyl methacrylate,main,False,0,,,,False,False,methanol: homogeneous,methyl methacrylate: partial,maybe decantable,,amide needs more entrainer
+methanol / triethylamine,main,False,0,,,,False,False,methanol: homogeneous,triethylamine: partial,maybe decantable,,amide needs more entrainer
+n-butanol / n-butyl acetate,main,False,0,,,,False,False,n-butanol: hetero,n-butyl acetate: partial,decantable,54,amide needs more entrainer
+isopropanol / tetrahydrofuran,borderline,False,15,3-pyridylacetonitrile -> NC(=O)Cc1cccnc1,1.4702281580411798,,False,False,isopropanol: homogeneous,tetrahydrofuran: homogeneous,homogeneous,,amide needs more entrainer
+acetone / methanol,borderline,False,9,2-cyanopyridine -> NC(=O)c1ccccn1,0.889098532494759,0.8516064257028113,True,True,acetone: homogeneous,methanol: homogeneous,homogeneous,,both conditions can hold
+ethanol / tert-butanol,borderline,True,1,2-cyanopyridine -> NC(=O)c1ccccn1,1.4954117506852582,1.4954117506852582,False,False,ethanol: homogeneous,tert-butanol: homogeneous,homogeneous,,amide needs more entrainer
+methyl acetate / tetrahydrofuran,borderline,False,1,2-phenylpropionitrile -> CC(C(N)=O)c1ccccc1,2.0412733260153675,,False,False,methyl acetate: partial,tetrahydrofuran: homogeneous,maybe decantable,,amide needs more entrainer
+acetone / diisopropyl ether,borderline,False,0,,,,False,False,acetone: homogeneous,diisopropyl ether: immiscible,decantable,,amide needs more entrainer
+ethanol / isopropanol,borderline,False,0,,,,False,False,ethanol: homogeneous,isopropanol: homogeneous,homogeneous,,amide needs more entrainer

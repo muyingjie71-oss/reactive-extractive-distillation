@@ -1,0 +1,246 @@
+key,value,unit,how,source
+sieve_bulk_density,730.0,kg/m3,45-46 lb/ft3,"Sigma-Aldrich, Molecular Sieves (technical article), Table 1, 3A beads"
+sieve_heat_of_adsorption,4.19,MJ/kg water,"1,800 BTU/lb, the maximum","Sigma-Aldrich, Molecular Sieves (technical article), Table 1, 3A beads"
+sieve_working_capacity_base,11.4,wt%,19 wt% x life factor 0.6,"Moshfeghian 2015, Campbell Tip of the Month (October), design basis"
+sieve_working_capacity_low,6.0,wt%,half of the base,assumption
+cycle_on_stream_h,12.0,h,two beds,assumption
+purge_gas_temperature_C,244.0,C,"254 C steam, 10 K approach; 3A regenerates at 175-260 C","Sigma-Aldrich, Molecular Sieves (technical article), Table 1, 3A beads"
+heating_efficiency_base,0.5,-,heat taken up by the bed / heater duty,assumption
+sieve_price_USD_per_kg,1-5.5,US$/kg,base 3,"IndexBox (powders US$600-1,200/t, cartridges US$3.5-5.5/kg)"
+x0.5_base_water_kg_h,9.008,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_base_sieve_kg_per_bed,948.2,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_base_bed_diameter_m,0.82,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_base_bed_height_m,2.46,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_base_velocity_m_h,13.2,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_base_heat_MJ_per_kg_water,16.8,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_base_heater_kW,84.2,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_base_capital_kUSD,199.8,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_base_capital_kUSD_per_yr,66.6,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_base_sieve_kUSD_per_yr,1.896,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_base_steam_kUSD_per_yr,12.0,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_base_dryer_kUSD_per_yr,80.9,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_base_TAC_dryer_two_columns_kUSD_per_yr,822.5,kUS$/yr,extractive column of DMSO process + alcohol column as in RED + dryer,costs/tac_by_job_1pct.csv and this estimate
+x0.5_base_ratio_to_DMSO,0.927,-,TAC / TAC of the DMSO process,costs/tac_ethanol_thf.csv
+x0.5_base_ratio_to_RED,0.857,-,TAC / TAC of RED,costs/tac_ethanol_thf.csv
+x0.5_base_TAC_no_alcohol_saving_kUSD_per_yr,848.4,kUS$/yr,"alcohol column of the DMSO process (at 0.5 mol% its own, else that at 1 mol%) instead",sensitivity
+x0.5_base_TAC_twice_dryer_capital_kUSD_per_yr,889.1,kUS$/yr,dryer capital doubled,sensitivity
+x0.5_low_water_kg_h,9.008,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_low_sieve_kg_per_bed,948.2,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_low_bed_diameter_m,0.82,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_low_bed_height_m,2.46,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_low_velocity_m_h,13.2,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_low_heat_MJ_per_kg_water,16.8,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_low_heater_kW,84.2,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_low_capital_kUSD,199.8,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_low_capital_kUSD_per_yr,66.6,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_low_sieve_kUSD_per_yr,0.632,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_low_steam_kUSD_per_yr,12.0,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_low_dryer_kUSD_per_yr,79.7,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_low_TAC_dryer_two_columns_kUSD_per_yr,821.3,kUS$/yr,extractive column of DMSO process + alcohol column as in RED + dryer,costs/tac_by_job_1pct.csv and this estimate
+x0.5_low_ratio_to_DMSO,0.926,-,TAC / TAC of the DMSO process,costs/tac_ethanol_thf.csv
+x0.5_low_ratio_to_RED,0.855,-,TAC / TAC of RED,costs/tac_ethanol_thf.csv
+x0.5_high_water_kg_h,9.008,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_high_sieve_kg_per_bed,1801.5,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_high_bed_diameter_m,1.016,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_high_bed_height_m,3.047,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_high_velocity_m_h,8.579,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_high_heat_MJ_per_kg_water,35.2,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_high_heater_kW,176.3,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_high_capital_kUSD,616.2,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_high_capital_kUSD_per_yr,205.4,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_high_sieve_kUSD_per_yr,6.606,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_high_steam_kUSD_per_yr,25.1,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_high_dryer_kUSD_per_yr,238.0,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x0.5_high_TAC_dryer_two_columns_kUSD_per_yr,979.6,kUS$/yr,extractive column of DMSO process + alcohol column as in RED + dryer,costs/tac_by_job_1pct.csv and this estimate
+x0.5_high_ratio_to_DMSO,1.104,-,TAC / TAC of the DMSO process,costs/tac_ethanol_thf.csv
+x0.5_high_ratio_to_RED,1.02,-,TAC / TAC of RED,costs/tac_ethanol_thf.csv
+x1_base_water_kg_h,18.0,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_base_sieve_kg_per_bed,1896.3,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_base_bed_diameter_m,1.033,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_base_bed_height_m,3.099,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_base_velocity_m_h,8.26,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_base_heat_MJ_per_kg_water,16.4,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_base_heater_kW,163.8,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_base_capital_kUSD,302.0,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_base_capital_kUSD_per_yr,100.7,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_base_sieve_kUSD_per_yr,3.793,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_base_steam_kUSD_per_yr,23.3,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_base_dryer_kUSD_per_yr,128.6,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_base_TAC_dryer_two_columns_kUSD_per_yr,870.2,kUS$/yr,extractive column of DMSO process + alcohol column as in RED + dryer,costs/tac_by_job_1pct.csv and this estimate
+x1_base_ratio_to_DMSO,0.885,-,TAC / TAC of the DMSO process,costs/tac_ethanol_thf.csv
+x1_base_ratio_to_RED,0.884,-,TAC / TAC of RED,costs/tac_ethanol_thf.csv
+x1_base_TAC_no_alcohol_saving_kUSD_per_yr,973.0,kUS$/yr,"alcohol column of the DMSO process (at 0.5 mol% its own, else that at 1 mol%) instead",sensitivity
+x1_base_TAC_twice_dryer_capital_kUSD_per_yr,970.9,kUS$/yr,dryer capital doubled,sensitivity
+x1_low_water_kg_h,18.0,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_low_sieve_kg_per_bed,1896.3,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_low_bed_diameter_m,1.033,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_low_bed_height_m,3.099,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_low_velocity_m_h,8.26,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_low_heat_MJ_per_kg_water,16.4,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_low_heater_kW,163.8,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_low_capital_kUSD,302.0,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_low_capital_kUSD_per_yr,100.7,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_low_sieve_kUSD_per_yr,1.264,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_low_steam_kUSD_per_yr,23.3,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_low_dryer_kUSD_per_yr,126.1,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_low_TAC_dryer_two_columns_kUSD_per_yr,867.7,kUS$/yr,extractive column of DMSO process + alcohol column as in RED + dryer,costs/tac_by_job_1pct.csv and this estimate
+x1_low_ratio_to_DMSO,0.882,-,TAC / TAC of the DMSO process,costs/tac_ethanol_thf.csv
+x1_low_ratio_to_RED,0.882,-,TAC / TAC of RED,costs/tac_ethanol_thf.csv
+x1_high_water_kg_h,18.0,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_high_sieve_kg_per_bed,3603.0,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_high_bed_diameter_m,1.28,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_high_bed_height_m,3.839,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_high_velocity_m_h,5.385,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_high_heat_MJ_per_kg_water,34.3,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_high_heater_kW,343.1,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_high_capital_kUSD,935.6,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_high_capital_kUSD_per_yr,311.9,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_high_sieve_kUSD_per_yr,13.2,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_high_steam_kUSD_per_yr,48.8,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_high_dryer_kUSD_per_yr,375.6,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x1_high_TAC_dryer_two_columns_kUSD_per_yr,1117.2,kUS$/yr,extractive column of DMSO process + alcohol column as in RED + dryer,costs/tac_by_job_1pct.csv and this estimate
+x1_high_ratio_to_DMSO,1.136,-,TAC / TAC of the DMSO process,costs/tac_ethanol_thf.csv
+x1_high_ratio_to_RED,1.136,-,TAC / TAC of RED,costs/tac_ethanol_thf.csv
+x2_base_water_kg_h,36.0,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_base_sieve_kg_per_bed,3792.6,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_base_bed_diameter_m,1.302,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_base_bed_height_m,3.905,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_base_velocity_m_h,5.165,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_base_heat_MJ_per_kg_water,16.0,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_base_heater_kW,320.7,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_base_capital_kUSD,459.5,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_base_capital_kUSD_per_yr,153.2,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_base_sieve_kUSD_per_yr,7.585,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_base_steam_kUSD_per_yr,45.6,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_base_dryer_kUSD_per_yr,208.0,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_base_TAC_dryer_two_columns_kUSD_per_yr,949.6,kUS$/yr,extractive column of DMSO process + alcohol column as in RED + dryer,costs/tac_by_job_1pct.csv and this estimate
+x2_base_ratio_to_DMSO,0.93,-,TAC / TAC of the DMSO process,costs/tac_ethanol_thf.csv
+x2_base_ratio_to_RED,0.914,-,TAC / TAC of RED,costs/tac_ethanol_thf.csv
+x2_base_TAC_no_alcohol_saving_kUSD_per_yr,1052.4,kUS$/yr,"alcohol column of the DMSO process (at 0.5 mol% its own, else that at 1 mol%) instead",sensitivity
+x2_base_TAC_twice_dryer_capital_kUSD_per_yr,1102.8,kUS$/yr,dryer capital doubled,sensitivity
+x2_low_water_kg_h,36.0,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_low_sieve_kg_per_bed,3792.6,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_low_bed_diameter_m,1.302,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_low_bed_height_m,3.905,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_low_velocity_m_h,5.165,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_low_heat_MJ_per_kg_water,16.0,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_low_heater_kW,320.7,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_low_capital_kUSD,459.5,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_low_capital_kUSD_per_yr,153.2,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_low_sieve_kUSD_per_yr,2.528,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_low_steam_kUSD_per_yr,45.6,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_low_dryer_kUSD_per_yr,203.0,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_low_TAC_dryer_two_columns_kUSD_per_yr,944.6,kUS$/yr,extractive column of DMSO process + alcohol column as in RED + dryer,costs/tac_by_job_1pct.csv and this estimate
+x2_low_ratio_to_DMSO,0.925,-,TAC / TAC of the DMSO process,costs/tac_ethanol_thf.csv
+x2_low_ratio_to_RED,0.909,-,TAC / TAC of RED,costs/tac_ethanol_thf.csv
+x2_high_water_kg_h,36.0,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_high_sieve_kg_per_bed,7206.0,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_high_bed_diameter_m,1.612,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_high_bed_height_m,4.836,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_high_velocity_m_h,3.367,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_high_heat_MJ_per_kg_water,33.6,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_high_heater_kW,672.3,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_high_capital_kUSD,1428.8,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_high_capital_kUSD_per_yr,476.3,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_high_sieve_kUSD_per_yr,26.4,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_high_steam_kUSD_per_yr,95.6,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_high_dryer_kUSD_per_yr,601.8,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x2_high_TAC_dryer_two_columns_kUSD_per_yr,1343.4,kUS$/yr,extractive column of DMSO process + alcohol column as in RED + dryer,costs/tac_by_job_1pct.csv and this estimate
+x2_high_ratio_to_DMSO,1.315,-,TAC / TAC of the DMSO process,costs/tac_ethanol_thf.csv
+x2_high_ratio_to_RED,1.293,-,TAC / TAC of RED,costs/tac_ethanol_thf.csv
+x3_base_water_kg_h,54.0,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_base_sieve_kg_per_bed,5688.9,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_base_bed_diameter_m,1.49,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_base_bed_height_m,4.47,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_base_velocity_m_h,3.912,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_base_heat_MJ_per_kg_water,15.9,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_base_heater_kW,476.4,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_base_capital_kUSD,588.8,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_base_capital_kUSD_per_yr,196.3,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_base_sieve_kUSD_per_yr,11.4,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_base_steam_kUSD_per_yr,67.8,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_base_dryer_kUSD_per_yr,277.9,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_base_TAC_dryer_two_columns_kUSD_per_yr,1019.5,kUS$/yr,extractive column of DMSO process + alcohol column as in RED + dryer,costs/tac_by_job_1pct.csv and this estimate
+x3_base_ratio_to_DMSO,0.984,-,TAC / TAC of the DMSO process,costs/tac_ethanol_thf.csv
+x3_base_ratio_to_RED,0.948,-,TAC / TAC of RED,costs/tac_ethanol_thf.csv
+x3_base_TAC_no_alcohol_saving_kUSD_per_yr,1122.3,kUS$/yr,"alcohol column of the DMSO process (at 0.5 mol% its own, else that at 1 mol%) instead",sensitivity
+x3_base_TAC_twice_dryer_capital_kUSD_per_yr,1215.7,kUS$/yr,dryer capital doubled,sensitivity
+x3_low_water_kg_h,54.0,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_low_sieve_kg_per_bed,5688.9,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_low_bed_diameter_m,1.49,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_low_bed_height_m,4.47,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_low_velocity_m_h,3.912,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_low_heat_MJ_per_kg_water,15.9,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_low_heater_kW,476.4,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_low_capital_kUSD,588.8,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_low_capital_kUSD_per_yr,196.3,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_low_sieve_kUSD_per_yr,3.793,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_low_steam_kUSD_per_yr,67.8,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_low_dryer_kUSD_per_yr,270.3,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_low_TAC_dryer_two_columns_kUSD_per_yr,1011.9,kUS$/yr,extractive column of DMSO process + alcohol column as in RED + dryer,costs/tac_by_job_1pct.csv and this estimate
+x3_low_ratio_to_DMSO,0.977,-,TAC / TAC of the DMSO process,costs/tac_ethanol_thf.csv
+x3_low_ratio_to_RED,0.94,-,TAC / TAC of RED,costs/tac_ethanol_thf.csv
+x3_high_water_kg_h,54.0,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_high_sieve_kg_per_bed,10809.0,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_high_bed_diameter_m,1.845,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_high_bed_height_m,5.536,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_high_velocity_m_h,2.55,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_high_heat_MJ_per_kg_water,33.3,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_high_heater_kW,998.8,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_high_capital_kUSD,1834.3,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_high_capital_kUSD_per_yr,611.4,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_high_sieve_kUSD_per_yr,39.6,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_high_steam_kUSD_per_yr,142.1,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_high_dryer_kUSD_per_yr,798.2,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x3_high_TAC_dryer_two_columns_kUSD_per_yr,1539.8,kUS$/yr,extractive column of DMSO process + alcohol column as in RED + dryer,costs/tac_by_job_1pct.csv and this estimate
+x3_high_ratio_to_DMSO,1.487,-,TAC / TAC of the DMSO process,costs/tac_ethanol_thf.csv
+x3_high_ratio_to_RED,1.431,-,TAC / TAC of RED,costs/tac_ethanol_thf.csv
+x5_base_water_kg_h,90.1,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_base_sieve_kg_per_bed,9481.6,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_base_bed_diameter_m,1.767,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_base_bed_height_m,5.3,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_base_velocity_m_h,2.741,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_base_heat_MJ_per_kg_water,15.7,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_base_heater_kW,786.0,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_base_capital_kUSD,806.5,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_base_capital_kUSD_per_yr,268.8,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_base_sieve_kUSD_per_yr,19.0,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_base_steam_kUSD_per_yr,111.8,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_base_dryer_kUSD_per_yr,403.6,,"dryer, case base",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_base_TAC_dryer_two_columns_kUSD_per_yr,1145.2,kUS$/yr,extractive column of DMSO process + alcohol column as in RED + dryer,costs/tac_by_job_1pct.csv and this estimate
+x5_base_ratio_to_DMSO,1.107,-,TAC / TAC of the DMSO process,costs/tac_ethanol_thf.csv
+x5_base_ratio_to_RED,0.988,-,TAC / TAC of RED,costs/tac_ethanol_thf.csv
+x5_base_TAC_no_alcohol_saving_kUSD_per_yr,1248.0,kUS$/yr,"alcohol column of the DMSO process (at 0.5 mol% its own, else that at 1 mol%) instead",sensitivity
+x5_base_TAC_twice_dryer_capital_kUSD_per_yr,1414.1,kUS$/yr,dryer capital doubled,sensitivity
+x5_low_water_kg_h,90.1,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_low_sieve_kg_per_bed,9481.6,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_low_bed_diameter_m,1.767,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_low_bed_height_m,5.3,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_low_velocity_m_h,2.741,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_low_heat_MJ_per_kg_water,15.7,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_low_heater_kW,786.0,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_low_capital_kUSD,806.5,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_low_capital_kUSD_per_yr,268.8,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_low_sieve_kUSD_per_yr,6.321,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_low_steam_kUSD_per_yr,111.8,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_low_dryer_kUSD_per_yr,391.0,,"dryer, case low",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_low_TAC_dryer_two_columns_kUSD_per_yr,1132.6,kUS$/yr,extractive column of DMSO process + alcohol column as in RED + dryer,costs/tac_by_job_1pct.csv and this estimate
+x5_low_ratio_to_DMSO,1.095,-,TAC / TAC of the DMSO process,costs/tac_ethanol_thf.csv
+x5_low_ratio_to_RED,0.978,-,TAC / TAC of RED,costs/tac_ethanol_thf.csv
+x5_high_water_kg_h,90.1,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_high_sieve_kg_per_bed,18015.0,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_high_bed_diameter_m,2.188,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_high_bed_height_m,6.564,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_high_velocity_m_h,1.786,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_high_heat_MJ_per_kg_water,32.9,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_high_heater_kW,1648.1,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_high_capital_kUSD,2517.6,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_high_capital_kUSD_per_yr,839.2,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_high_sieve_kUSD_per_yr,66.1,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_high_steam_kUSD_per_yr,234.5,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_high_dryer_kUSD_per_yr,1148.1,,"dryer, case high",assumption + Luyben 2011 (column shell and exchanger correlations of our Methods)
+x5_high_TAC_dryer_two_columns_kUSD_per_yr,1889.7,kUS$/yr,extractive column of DMSO process + alcohol column as in RED + dryer,costs/tac_by_job_1pct.csv and this estimate
+x5_high_ratio_to_DMSO,1.826,-,TAC / TAC of the DMSO process,costs/tac_ethanol_thf.csv
+x5_high_ratio_to_RED,1.631,-,TAC / TAC of RED,costs/tac_ethanol_thf.csv
+saving_recovery_and_alcohol_1pct_kUSD_per_yr,242.2,kUS$/yr,recovery column + (alcohol column of DMSO - that of RED) at 1 mol%,costs/tac_by_job_1pct.csv
+dryer_breakeven_1pct_kUSD_per_yr,242.2,kUS$/yr,TAC of DMSO process - two columns,costs/tac_by_job_1pct.csv and costs/tac_ethanol_thf.csv

@@ -1,0 +1,41 @@
+group,mixture,main_or_borderline,water_phase,published_RED,designed_in_full,best_solvent_needed_x,best_solvent,product_needed_x,best_product,product_to_solvent_ratio,colour,alcohol_the_reagent_meets,alcohol_water_azeotrope,azeotrope_note,azeotrope_source
+water can split off,benzene/isopropanol,main,decantable,yes,,0.3756,phenol,0.5634,acetonitrile -> CC(N)=O,1.5,published (black),,,,
+water can split off,benzene/n-propanol,main,decantable,yes,,0.2028,propylene carbonate,0.1954,2-pyridylacetonitrile -> NC(=O)Cc1ccccn1,0.964,published (black),n-propanol,yes,"n-propanol-water 88.1 C, 71.8 wt% n-propanol",https://www.homepages.ed.ac.uk/jwp/Chemeng/azeotrope/WW.html
+water can split off,benzene/tert-butanol,main,decantable,no,,0.4218,phenol,,,,other (grey),,,,
+water can split off,butanone/ethyl acetate,main,decantable,no,,0.5056,N-formylmorpholine,0.6806,epichlorohydrin -> OCC(O)CCl,1.346,other (grey),,,,
+water can split off,chloroform/ethanol,main,decantable,no,,0.1362,phenol,0.2198,2-cyanopyridine -> NC(=O)c1ccccn1,1.614,other (grey),,,,
+water can split off,cyclohexane/isopropanol,main,decantable,yes,,0.3956,phenol,,,,published (black),,,,
+water can split off,cyclohexane/tert-butanol,main,decantable,no,,0.3731,phenol,,,,other (grey),,,,
+water can split off,diisopropyl ether/isopropanol,main,decantable,yes,,0.2619,"N,N-dimethylacetamide",0.2322,acetonitrile -> CC(N)=O,0.886,published (black),isopropanol,yes,"isopropanol-water 80.4 C, 87.8 wt%",https://www.homepages.ed.ac.uk/jwp/Chemeng/azeotrope/WW.html
+water can split off,dimethyl carbonate/ethanol,main,decantable,no,,0.3521,tetraglyme,0.6947,acetonitrile -> CC(N)=O,1.973,other (grey),,,,
+water can split off,dimethyl carbonate/methanol,main,decantable,no,,0.2078,sulfolane,,,,other (grey),,,,
+water can split off,dipropyl ether/isopropanol,main,decantable,no,,0.415,n-decane,0.5811,acetonitrile -> CC(N)=O,1.4,other (grey),,,,
+water can split off,ethanol/ethyl acetate,main,decantable,yes,,0.2946,propylene carbonate,0.4291,2-cyanopyridine -> NC(=O)c1ccccn1,1.456,published (black),,,,
+water can split off,ethanol/ethyl tert-butyl ether,main,decantable,no,,0.307,N-methyl-2-pyrrolidone,0.4197,acetonitrile -> CC(N)=O,1.367,other (grey),,,,
+water can split off,ethanol/toluene,main,decantable,no,,0.2456,tetralin,0.6903,2-phenylpropionitrile -> CC(C(N)=O)c1ccccc1,2.811,other (grey),,,,
+water can split off,ethyl acetate/isopropanol,main,decantable,yes,,0.2172,propylene carbonate,0.3207,cyclopropanecarbonitrile -> NC(=O)C1CC1,1.476,published (black),,,,
+water can split off,ethyl acetate/methanol,main,decantable,yes,,0.2896,o-dichlorobenzene,,,,published (black),,,,
+water can split off,isopropanol/n-hexane,main,decantable,no,,0.3639,2-butoxyethanol,,,,other (grey),,,,
+water can split off,n-butanol/n-butyl acetate,main,decantable,no,,0.301,tetralin,,,,other (grey),,,,
+water can split off,n-butanol/toluene,main,decantable,yes,,0.3143,phenol,0.2606,3-pyridylacetonitrile -> NC(=O)Cc1cccnc1,0.829,published (black),n-butanol,yes,"n-butanol-water 93.0 C, 55.5 wt% n-butanol (heterogeneous)",https://www.homepages.ed.ac.uk/jwp/Chemeng/azeotrope/hetero.html
+water can split off,acetone/diisopropyl ether,borderline,decantable,no,,0.3498,n-decane,,,,other (grey),,,,
+water can split off,butanone/ethanol,main,maybe decantable,yes,,0.3655,phenol,,,,published (black),,,,
+water can split off,butanone/isopropanol,main,maybe decantable,no,,0.3808,propylene carbonate,0.587,cyclopropanecarbonitrile -> NC(=O)C1CC1,1.541,other (grey),,,,
+water can split off,diethoxymethane/ethanol,main,maybe decantable,no,,0.3144,ethylbenzene,,,,other (grey),,,,
+water can split off,ethyl propionate/n-propanol,main,maybe decantable,no,,0.3695,N-methyl-2-pyrrolidone,0.4241,3-pyridylacetonitrile -> NC(=O)Cc1cccnc1,1.148,other (grey),,,,
+water can split off,isopropanol/isopropyl acetate,main,maybe decantable,no,,0.333,o-dichlorobenzene,0.6817,2-cyanopyridine -> NC(=O)c1ccccn1,2.047,other (grey),,,,
+water can split off,methanol/methyl acetate,main,maybe decantable,no,,0.2356,propylene carbonate,0.3622,propionitrile -> CCC(N)=O,1.537,other (grey),,,,
+water can split off,methanol/methyl methacrylate,main,maybe decantable,no,,0.1026,diethyl phthalate,,,,other (grey),,,,
+water can split off,methanol/methyl tert-butyl ether,main,maybe decantable,no,,0.2777,"N,N-dimethylacetamide",0.3247,acetonitrile -> CC(N)=O,1.169,other (grey),,,,
+water can split off,methanol/triethylamine,main,maybe decantable,no,,0.0817,di-n-butyl ether,,,,other (grey),,,,
+water can split off,n-propanol/n-propyl acetate,main,maybe decantable,no,,0.3697,propylene carbonate,0.535,2-cyanopyridine -> NC(=O)c1ccccn1,1.447,other (grey),,,,
+water can split off,phenol/pyridine,main,maybe decantable,no,,0.0864,propylene carbonate,0.1027,pyrazinecarbonitrile -> NC(=O)c1cnccn1,1.189,other (grey),,,,
+water can split off,methyl acetate/THF,borderline,maybe decantable,no,,0.2224,diethyl phthalate,0.454,2-phenylpropionitrile -> CC(C(N)=O)c1ccccc1,2.041,other (grey),,,,
+"water stays mixed, alcohol-water azeotrope","1,4-dioxane/ethanol",main,homogeneous,yes,,0.0789,diethyl phthalate,0.2831,COc1cc(C#N)cc(OC)c1 -> COc1cc(OC)cc(C(N)=O)c1,3.589,published (black),ethanol,yes,"ethanol-water 78.2 C, 95.6 wt% (1,4-dioxane-water also, 87.8 C, 81.6 wt%)",https://www.homepages.ed.ac.uk/jwp/Chemeng/azeotrope/WW.html
+"water stays mixed, alcohol-water azeotrope","1,4-dioxane/isopropanol",main,homogeneous,no,,0.1021,diethyl phthalate,0.2085,3-pyridylacetonitrile -> NC(=O)Cc1cccnc1,2.042,other (grey),isopropanol,yes,"isopropanol-water 80.4 C, 87.8 wt% (1,4-dioxane-water also, 87.8 C)",https://www.homepages.ed.ac.uk/jwp/Chemeng/azeotrope/WW.html
+"water stays mixed, alcohol-water azeotrope",ethanol/THF,main,homogeneous,yes,yes,0.1795,propylene carbonate,0.2493,2-cyanopyridine -> NC(=O)c1ccccn1,1.389,"designed in full (orange, named)",ethanol,yes,"ethanol-water 78.2 C, 95.6 wt% ethanol",https://www.homepages.ed.ac.uk/jwp/Chemeng/azeotrope/WW.html
+"water stays mixed, no azeotrope",methanol/THF,main,homogeneous,yes,,0.4415,cumene,0.5871,acetonitrile -> CC(N)=O,1.33,published (black),methanol,no,"methanol-water has no azeotrope (not in the table, zeotropic VLE)",https://www.homepages.ed.ac.uk/jwp/Chemeng/azeotrope/WW.html
+"water stays mixed, no azeotrope",acetone/methanol,borderline,homogeneous,no,yes,0.2329,propylene carbonate,0.2071,2-cyanopyridine -> NC(=O)c1ccccn1,0.889,"designed in full (orange, named)",methanol,no,"methanol-water has no azeotrope (not in the table, zeotropic VLE)",https://www.homepages.ed.ac.uk/jwp/Chemeng/azeotrope/WW.html
+"water stays mixed, alcohol-water azeotrope",ethanol/isopropanol,borderline,homogeneous,no,,,,,,,other (grey),ethanol and isopropanol,yes,"ethanol-water 78.2 C, isopropanol-water 80.4 C",https://www.homepages.ed.ac.uk/jwp/Chemeng/azeotrope/WW.html
+"water stays mixed, alcohol-water azeotrope",ethanol/tert-butanol,borderline,homogeneous,yes,,0.4097,n-octane,0.6127,2-cyanopyridine -> NC(=O)c1ccccn1,1.495,published (black),ethanol and tert-butanol,yes,"ethanol-water 78.2 C, tert-butanol-water 79.9 C, 88.2 wt%",https://www.homepages.ed.ac.uk/jwp/Chemeng/azeotrope/WW.html
+"water stays mixed, alcohol-water azeotrope",isopropanol/THF,borderline,homogeneous,no,,0.0877,N-methyl-2-pyrrolidone,0.129,3-pyridylacetonitrile -> NC(=O)Cc1cccnc1,1.47,other (grey),isopropanol,yes,"isopropanol-water 80.4 C, 87.8 wt%",https://www.homepages.ed.ac.uk/jwp/Chemeng/azeotrope/WW.html | https://en.wikipedia.org/wiki/Azeotrope_tables

@@ -1,0 +1,63 @@
+mixture,kind,feed_water_mol_pct,recovery_column_kW,DMSO_loop
+ethanol/THF,point,1.0,243.3,closed
+ethanol/THF,point,2.0,275.1,closed
+ethanol/THF,point,3.0,315.9,closed
+ethanol/THF,point,5.0,315.9,closed
+ethanol/THF,point,10.0,359.8,closed
+ethanol/THF,point,20.0,447.6,closed
+ethanol/THF,point,34.0,563.5,closed
+ethanol/THF,fit line,0.8,271.0,
+ethanol/THF,fit line,0.9407,272.2,
+ethanol/THF,fit line,1.106,273.7,
+ethanol/THF,fit line,1.301,275.5,
+ethanol/THF,fit line,1.53,277.5,
+ethanol/THF,fit line,1.799,280.0,
+ethanol/THF,fit line,2.115,282.8,
+ethanol/THF,fit line,2.487,286.2,
+ethanol/THF,fit line,2.925,290.1,
+ethanol/THF,fit line,3.44,294.7,
+ethanol/THF,fit line,4.045,300.2,
+ethanol/THF,fit line,4.756,306.6,
+ethanol/THF,fit line,5.593,314.1,
+ethanol/THF,fit line,6.577,322.9,
+ethanol/THF,fit line,7.734,333.3,
+ethanol/THF,fit line,9.094,345.6,
+ethanol/THF,fit line,10.69,360.0,
+ethanol/THF,fit line,12.58,376.9,
+ethanol/THF,fit line,14.79,396.8,
+ethanol/THF,fit line,17.39,420.2,
+ethanol/THF,fit line,20.45,447.7,
+ethanol/THF,fit line,24.05,480.1,
+ethanol/THF,fit line,28.28,518.1,
+ethanol/THF,fit line,33.25,562.9,
+ethanol/THF,fit line,39.1,615.5,
+acetone/methanol,point,1.0,177.9,closed
+acetone/methanol,point,2.0,196.2,closed
+acetone/methanol,point,3.0,243.4,closed
+acetone/methanol,point,5.0,225.7,closed
+acetone/methanol,point,10.0,275.5,closed
+acetone/methanol,fit line,0.8,191.2,
+acetone/methanol,fit line,0.894,192.1,
+acetone/methanol,fit line,0.999,193.1,
+acetone/methanol,fit line,1.116,194.2,
+acetone/methanol,fit line,1.247,195.4,
+acetone/methanol,fit line,1.394,196.8,
+acetone/methanol,fit line,1.558,198.4,
+acetone/methanol,fit line,1.741,200.2,
+acetone/methanol,fit line,1.945,202.1,
+acetone/methanol,fit line,2.174,204.3,
+acetone/methanol,fit line,2.429,206.7,
+acetone/methanol,fit line,2.714,209.5,
+acetone/methanol,fit line,3.033,212.5,
+acetone/methanol,fit line,3.389,215.9,
+acetone/methanol,fit line,3.788,219.7,
+acetone/methanol,fit line,4.232,224.0,
+acetone/methanol,fit line,4.73,228.8,
+acetone/methanol,fit line,5.285,234.1,
+acetone/methanol,fit line,5.906,240.0,
+acetone/methanol,fit line,6.6,246.6,
+acetone/methanol,fit line,7.375,254.1,
+acetone/methanol,fit line,8.241,262.3,
+acetone/methanol,fit line,9.209,271.6,
+acetone/methanol,fit line,10.29,282.0,
+acetone/methanol,fit line,11.5,293.5,

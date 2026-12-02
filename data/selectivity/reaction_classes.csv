@@ -1,0 +1,9 @@
+reaction_class,industrial_example,also_reacts_with_alcohols,groups_it_also_attacks
+epoxide hydration,ethylene oxide -> ethylene glycol,yes,"alcohols, amines, acids, thiols, epoxides"
+cyclic carbonate hydrolysis,ethylene carbonate -> ethylene glycol + CO2,yes,"alcohols, amines"
+olefin hydration (acid),"propene -> isopropanol, cyclohexene -> cyclohexanol",yes,"alcohols, acids, olefins"
+nitrile hydration,acrylonitrile -> acrylamide,no,nitriles
+anhydride hydrolysis,acetic anhydride -> acetic acid,yes,"alcohols, amines"
+ester hydrolysis (acid),methyl acetate -> acetic acid + methanol,yes,"alcohols, amines, esters"
+acetal hydrolysis (acid),"methylal, orthoformates (drying agents)",yes,"alcohols, acetals"
+unsaturated aldehyde hydration (acid),acrolein -> 3-hydroxypropanal,yes,"alcohols, amines"

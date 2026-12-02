@@ -1,0 +1,8 @@
+step,main,borderline,source
+"organic pairs that already contain water, from 112 ternary mixtures in published separation studies",71,,screening/mixture_library.csv
+hard to separate and water hard to remove,39,6,screening/screened_mixtures.csv
+with a reaction that spares the alcohol (nitrile hydration),34,6,screening/screened_mixtures.csv
+with an amide that works as entrainer (least relative volatility 1.5),23,4,screening/mixtures.csv
+water stays mixed,4,3,screening/mixtures.csv
+"amide beats the best of 87 solvents, water mixed",0,1,screening/mixtures.csv (acetone/methanol)
+"amide beats the best solvent, any water behaviour",3,1,screening/mixtures.csv (all three split off water)

@@ -1,0 +1,7 @@
+solvents,model,pairs,solvents_n,mean_error_lnS,mean_abs_error_lnS,points_lngamma,mean_error_lngamma,mean_abs_error_lngamma
+N-H amide solvents,mod. UNIFAC Do2016,642,4,-0.054,0.199,334,-0.132,0.281
+N-H amide solvents,mod. UNIFAC 2.0,642,4,0.062,0.263,334,-0.059,0.255
+N-H amide solvents,COSMO-SAC 2010,642,4,0.137,0.323,334,-0.815,0.825
+library solvents,mod. UNIFAC Do2016,3813,24,0.035,0.282,3221,-0.1,0.295
+library solvents,mod. UNIFAC 2.0,3813,24,0.118,0.302,3221,-0.05,0.278
+library solvents,COSMO-SAC 2010,3813,24,-1.135,1.181,3221,-0.713,0.866

@@ -1,0 +1,3 @@
+marker,water_left_pct,alcohol_lost_pct,value,note
+target,0.2,0.1,,"remove 99.8 % of the water, keep 99.9 % of the alcohol"
+column,0.2,0.1,"relative volatility 2, 18.9 theoretical stages",Fenske minimum stages at total reflux for the same split; illustrative relative volatility

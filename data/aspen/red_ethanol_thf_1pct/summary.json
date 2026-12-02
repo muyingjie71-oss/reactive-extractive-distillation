@@ -1,0 +1,33 @@
+{
+ "water": 0.01,
+ "nt": 50,
+ "liquid": false,
+ "status": "main loop closed",
+ "kv_least": 51.849,
+ "s_partK": 61.2,
+ "design": "S 52 NF 24 (cat 16-36) 1.25 atm SRC feed 10",
+ "S": 52.0,
+ "NF": 24,
+ "ptop": 1.25,
+ "kv": 155.548,
+ "RR1": 2.7897,
+ "RR2": 0.0542,
+ "x_thf": 0.996,
+ "x_et2": 0.998786,
+ "x_ent2": 1e-05,
+ "water_conv": 0.999967,
+ "sle_max": 0.7308,
+ "makeup": null,
+ "heat_in": 2748.47,
+ "heat_out": -2713.06,
+ "main": 2627.59,
+ "regen": 120.88,
+ "QR_ERDC": 1693.22,
+ "QR_SRC": 934.37,
+ "by_utility": {
+  "LP steam (160 C)": 1701.22,
+  "MP steam (184 C)": 14.15,
+  "HP steam (254 C)": 974.35,
+  "above HP steam": 58.75
+ }
+}

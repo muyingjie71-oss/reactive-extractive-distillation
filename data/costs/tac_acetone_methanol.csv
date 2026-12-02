@@ -1,0 +1,6 @@
+feed_water_mol_pct,DMSO_kUSD_per_yr,RED_kUSD_per_yr,RED_to_DMSO,status
+1,893,899,1.006,recovery column reflux ratio 0.05; closing the DMSO loop adds 0.2 kUS$/yr
+2,903,945,1.045,sensitivity 1.030-1.203
+3,904,977,1.080,recovery column reflux ratio 0.05
+5,883,,,RED not simulated
+10,858,,,RED not simulated

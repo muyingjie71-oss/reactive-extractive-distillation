@@ -1,0 +1,102 @@
+key,value,unit,what,source
+mtbe_dbp_K,0.6,K,difference between the boiling points of isobutene and 1-butene,US 6657090
+mtbe_conversion_min_pct,99.9,%,overall isobutene conversion of the two-stage process (above),US 6657090
+mtbe_isobutene_limit_ppm,450,ppm by weight,isobutene allowed in raffinate II for pure 1-butene (below),US 6657090
+mtbe_ex2_feed_C4,61.471,wt%,example 2: C4 hydrocarbons in the feed of the reactive distillation column,US 6657090 table 2
+mtbe_ex2_feed_MTBE,34.82,wt%,example 2: MTBE in the column feed,US 6657090 table 2
+mtbe_ex2_feed_MSBE,0.04,wt%,example 2: methyl sec-butyl ether in the column feed,US 6657090 table 2
+mtbe_ex2_feed_TBA,0.22,wt%,example 2: tert-butanol in the column feed,US 6657090 table 2
+mtbe_ex2_feed_C8,0.039,wt%,example 2: C8 hydrocarbons in the column feed,US 6657090 table 2
+mtbe_ex2_feedC4_isobutene,0.720,wt% of the C4,example 2: isobutene in the C4 of the column feed,US 6657090 table 2B
+mtbe_ex2_feedC4_linear,79.996,wt% of the C4,example 2: 1-butene 42.383 + trans-2-butene 25.733 + cis-2-butene 11.880,US 6657090 table 2B
+mtbe_ex2_dist_C4,93.88,wt%,example 2: C4 hydrocarbons in the distillate (the rest is methanol),US 6657090 table 2
+mtbe_ex2_distC4_isobutene,0.018,wt% of the C4,example 2: isobutene in the C4 of the distillate,US 6657090 table 2B
+mtbe_ex2_bott_C4,0.17,wt%,example 2: C4 hydrocarbons in the bottom product,US 6657090 table 2
+mtbe_ex2_bott_MSBE,0.31,wt%,example 2: methyl sec-butyl ether in the bottom product (MTBE),US 6657090 table 2
+mtbe_ex3_feed_C4,61.77,wt%,example 3: C4 hydrocarbons in the feed of the reactive distillation column,US 6657090 table 3
+mtbe_ex3_feed_MTBE,34.84,wt%,example 3: MTBE in the column feed,US 6657090 table 3
+mtbe_ex3_feed_MSBE,0.04,wt%,example 3: methyl sec-butyl ether in the column feed,US 6657090 table 3
+mtbe_ex3_feed_TBA,0.19,wt%,example 3: tert-butanol in the column feed,US 6657090 table 3
+mtbe_ex3_feed_C8,0.04,wt%,example 3: C8 hydrocarbons in the column feed,US 6657090 table 3
+mtbe_ex3_feedC4_isobutene,0.709,wt% of the C4,example 3: isobutene in the C4 of the column feed,US 6657090 table 3B
+mtbe_ex3_feedC4_linear,78.699,wt% of the C4,example 3: 1-butene 42.185 + trans-2-butene 24.589 + cis-2-butene 11.925,US 6657090 table 3B
+mtbe_ex3_dist_C4,95.4,wt%,example 3: C4 hydrocarbons in the distillate (the rest is methanol),US 6657090 table 3
+mtbe_ex3_distC4_isobutene,0.018,wt% of the C4,example 3: isobutene in the C4 of the distillate,US 6657090 table 3B
+mtbe_ex3_bott_C4,0.11,wt%,example 3: C4 hydrocarbons in the bottom product,US 6657090 table 3
+mtbe_ex3_bott_MSBE,0.21,wt%,example 3: methyl sec-butyl ether in the bottom product (MTBE),US 6657090 table 3
+acetylene_in_pct,2,%,acetylene at the exit of a steam cracker (values as high as),"Kley, De Bellis and Schueth, Catal. Sci. Technol. (2023), doi 10.1039/d2cy01424f"
+acetylene_out_ppm,1,ppm,acetylene allowed in the ethylene (less than),"Kley, De Bellis and Schueth, Catal. Sci. Technol. (2023), doi 10.1039/d2cy01424f"
+acetylene_ethylene_loss_pct,1,%,ethylene loss assumed in our calculation of the selectivity required,our assumption
+mea_srd_lo,3.6,MJ per kg of CO2,specific reboiler duty of 30 wt% monoethanolamine at 90% capture; lower end,"Biermann, Normann, Johnsson, Hoballah, Onarheim, Ind. Eng. Chem. Res. 61 (2022), doi:10.1021/acs.iecr.2c02205 (30 wt% MEA, mobile test unit of about 120 kg CO2 per hour, about 500 h)"
+mea_srd_hi,3.8,MJ per kg of CO2,same; upper end,"Biermann, Normann, Johnsson, Hoballah, Onarheim, Ind. Eng. Chem. Res. 61 (2022), doi:10.1021/acs.iecr.2c02205 (30 wt% MEA, mobile test unit of about 120 kg CO2 per hour, about 500 h)"
+mea_dh_reaction_GJ_per_t,2.02,GJ per tonne of CO2,"heat of absorption of CO2 in 30 wt% monoethanolamine, 88.91 kJ/mol at 298 K (integral, loading 0.565), divided by 44.01 g/mol","Kim, Lim, Jeong, Yoon, Bae, Nam, Bull. Korean Chem. Soc. 34 (2013) 783, doi:10.5012/bkcs.2013.34.3.783"
+o2_vent_kg_per_t_lo,0.5,kg of steam per t of feedwater,venting rate recommended for a pressurised deaerator; lower end,"Spirax Sarco, The Steam and Condensate Loop (Spirax-Sarco Ltd, 2007), Learn about steam web modules, Pressurised deaerators"
+o2_vent_kg_per_t_hi,2,kg of steam per t of feedwater,same; upper end,"Spirax Sarco, The Steam and Condensate Loop (Spirax-Sarco Ltd, 2007), Learn about steam web modules, Pressurised deaerators"
+o2_feedtank_ppm,2,ppm,oxygen left in a boiler feedtank at 85-90 C (around),"Spirax Sarco, The Steam and Condensate Loop (Spirax-Sarco Ltd, 2007), Learn about steam web modules, Pressurised deaerators"
+o2_deaerator_ppb,20,ppb,oxygen that a pressurised deaerator reaches without chemicals (less than),"Spirax Sarco, The Steam and Condensate Loop (Spirax-Sarco Ltd, 2007), Learn about steam web modules, Pressurised deaerators"
+sulfite_dose_kg_per_kg_o2,8,kg of Na2SO3 per kg of O2,standard dosing rate of sodium sulfite (theory 7.88),"Spirax Sarco, The Steam and Condensate Loop (Spirax-Sarco Ltd, 2007), Learn about steam web modules, module 3.11"
+sulfite_price_lo,308,US$ per t,"sodium sulfite, China, September 2025","IMARC Group, sodium sulfite pricing report (web page)"
+sulfite_price_hi,622,US$ per t,"sodium sulfite, Germany, September 2025","IMARC Group, sodium sulfite pricing report (web page)"
+tds_shell_lo,2000,ppm,boiler-water TDS of very small shell boilers,"Spirax Sarco, The Steam and Condensate Loop (Spirax-Sarco Ltd, 2007), Learn about steam web modules, module 3.12"
+tds_shell_hi,3500,ppm,boiler-water TDS of larger shell boilers (up to),"Spirax Sarco, The Steam and Condensate Loop (Spirax-Sarco Ltd, 2007), Learn about steam web modules, module 3.12"
+blowdown_heat_recovered,0.82,fraction,blowdown energy recovered with a flash vessel and a heat exchanger (example),"Spirax Sarco, The Steam and Condensate Loop (Spirax-Sarco Ltd, 2007), Learn about steam web modules, module 3.13"
+h_steam_1p2bar,2683.0,kJ/kg,saturated steam at 1.2 bar,IAPWS-IF97 steam tables
+h_water_15C,63.0,kJ/kg,water at 15 C,IAPWS-IF97 steam tables
+h_water_sat_10bar,762.7,kJ/kg,saturated water at 10 bar,IAPWS-IF97 steam tables
+steam_lp_usd_per_gj,7.78,US$ per GJ,low-pressure steam of our designs,Turton 2018 (Methods)
+h2s_gri_mmscfd,16,million scf per day,gas treated in the field test,"GRI field test: Natural gas production: performance of commercial technology for removing small amounts of hydrogen sulfide, 2nd SPE/EPA E&P Environmental Conference, Houston, 1995 (OSTI 146216, abstract)"
+h2s_gri_ppm_in,19,ppmv,H2S in the gas,"GRI field test: Natural gas production: performance of commercial technology for removing small amounts of hydrogen sulfide, 2nd SPE/EPA E&P Environmental Conference, Houston, 1995 (OSTI 146216, abstract)"
+h2s_gri_ppm_out,4,ppmv,treatment specification met,"GRI field test: Natural gas production: performance of commercial technology for removing small amounts of hydrogen sulfide, 2nd SPE/EPA E&P Environmental Conference, Houston, 1995 (OSTI 146216, abstract)"
+h2s_gri_cost_lo,0.037,US$ per thousand scf,"treating cost incl. capital recovery, nitrite agent","GRI field test: Natural gas production: performance of commercial technology for removing small amounts of hydrogen sulfide, 2nd SPE/EPA E&P Environmental Conference, Houston, 1995 (OSTI 146216, abstract)"
+h2s_gri_cost_hi,0.051,US$ per thousand scf,"same, non-regenerable amine and triazine agents","GRI field test: Natural gas production: performance of commercial technology for removing small amounts of hydrogen sulfide, 2nd SPE/EPA E&P Environmental Conference, Houston, 1995 (OSTI 146216, abstract)"
+h2s_kn_mmscfd_max,10,million scf per day,wells where scavengers are usually applied (less than),"Kohl and Nielsen, Gas Purification, 5th edn (Gulf Publishing, 1997), p. 1297"
+h2s_kn_ppm_lo,10,ppm,"same; H2S content, lower end","Kohl and Nielsen, Gas Purification, 5th edn (Gulf Publishing, 1997), p. 1297"
+h2s_kn_ppm_hi,1000,ppm,same; upper end,"Kohl and Nielsen, Gas Purification, 5th edn (Gulf Publishing, 1997), p. 1297"
+amine_phys_psia_lo,60,psia,"acid-gas partial pressure above which physical solvents are favored (Tennyson and Schaaf 1977, 60-100)","Kohl and Nielsen, Gas Purification, 5th edn (Gulf Publishing, 1997), p. 4"
+amine_phys_psia_hi,200,psia,same (Christensen and Stupin 1978),"Kohl and Nielsen, Gas Purification, 5th edn (Gulf Publishing, 1997), p. 4"
+meth_max_pct,2.5,mol%,maximum carbon oxides for methanation (about),"Kohl and Nielsen, Gas Purification, 5th edn (Gulf Publishing, 1997), p. 1177"
+meth_co_in_lo,0.22,%,"CO at the inlet of the methanator of a 1,150 t/d ammonia plant","Kohl and Nielsen, Gas Purification, 5th edn (Gulf Publishing, 1997), Table 13-21 (Haldor Topsoe data, 1988)"
+meth_co_in_hi,0.38,%,"same, older catalyst","Kohl and Nielsen, Gas Purification, 5th edn (Gulf Publishing, 1997), Table 13-21"
+meth_co_out_ppm,1,ppmv,CO at the outlet (less than),"Kohl and Nielsen, Gas Purification, 5th edn (Gulf Publishing, 1997), Table 13-21"
+eo_cost_lo,37,US$ per kmol of water,EO used once in RED,"this work, Extended Data Table 1"
+eo_cost_hi,58,US$ per kmol of water,same,"this work, Extended Data Table 1"
+tds_hp_900psig,2000,mg/L,maximum boiler-water TDS at 900 psig,"Harrell, Steam System Survey Guide, ORNL/TM-2001/263 (DOE BestPractices Steam, 2002), Table 5"
+tds_hp_1200psig,500,mg/L,"maximum boiler-water TDS at 1,200 psig","Harrell, Steam System Survey Guide, ORNL/TM-2001/263 (DOE BestPractices Steam, 2002), Table 5"
+h_water_sat_900psig,1229.8,kJ/kg,"saturated water at 63.1 bar (900 psig), interpolated in the 1 MPa table",IAPWS-IF97 steam tables
+h_water_sat_1200psig,1334.1,kJ/kg,"saturated water at 83.8 bar (1,200 psig), interpolated in the 1 MPa table",IAPWS-IF97 steam tables
+vila1994_C4_isobutene_wt_min,40,wt%,"isobutene in the C4 cut of the batch tests (FCC unit), least","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, section 2"
+vila1994_C4_isobutene_wt_max,55,wt%,"isobutene in the C4 cut, most","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, section 2"
+vila1994_C4_1butene_wt_min,20,wt%,"1-butene in the C4 cut, least","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, section 2"
+vila1994_C4_1butene_wt_max,30,wt%,"1-butene in the C4 cut, most","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, section 2"
+vila1994_C4_t2butene_wt_min,5,wt%,"trans-2-butene in the C4 cut, least","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, section 2"
+vila1994_C4_t2butene_wt_max,10,wt%,"trans-2-butene in the C4 cut, most","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, section 2"
+vila1994_C4_c2butene_wt_min,3,wt%,"cis-2-butene in the C4 cut, least","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, section 2"
+vila1994_C4_c2butene_wt_max,8,wt%,"cis-2-butene in the C4 cut, most","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, section 2"
+vila1994_51C_run1_ratio,0.97,mol/mol,"run at 51 C (Lewatit K-2631, 10 g per 100 g of liquid, batch 4 h): methanol/isobutene","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_51C_run1_MSBE_wt,0.032,wt%,same run: methyl sec-butyl ether at the end,"Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_51C_run1_MTBE_wt,23.34,wt%,same run: MTBE at the end,"Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_51C_run2_ratio,1.24,mol/mol,"run at 51 C (Lewatit K-2631, 10 g per 100 g of liquid, batch 4 h): methanol/isobutene","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_51C_run2_MSBE_wt,0.0,wt%,same run: methyl sec-butyl ether at the end,"Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_51C_run2_MTBE_wt,27.95,wt%,same run: MTBE at the end,"Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_51C_run3_ratio,1.5,mol/mol,"run at 51 C (Lewatit K-2631, 10 g per 100 g of liquid, batch 4 h): methanol/isobutene","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_51C_run3_MSBE_wt,0.0,wt%,same run: methyl sec-butyl ether at the end,"Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_51C_run3_MTBE_wt,28.59,wt%,same run: MTBE at the end,"Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_51C_run4_ratio,2.41,mol/mol,"run at 51 C (Lewatit K-2631, 10 g per 100 g of liquid, batch 4 h): methanol/isobutene","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_51C_run4_MSBE_wt,0.0,wt%,same run: methyl sec-butyl ether at the end,"Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_51C_run4_MTBE_wt,30.11,wt%,same run: MTBE at the end,"Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_51C_run5_ratio,3.02,mol/mol,"run at 51 C (Lewatit K-2631, 10 g per 100 g of liquid, batch 4 h): methanol/isobutene","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_51C_run5_MSBE_wt,0.012,wt%,same run: methyl sec-butyl ether at the end,"Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_51C_run5_MTBE_wt,26.49,wt%,same run: MTBE at the end,"Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_51C_run6_ratio,3.49,mol/mol,"run at 51 C (Lewatit K-2631, 10 g per 100 g of liquid, batch 4 h): methanol/isobutene","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_51C_run6_MSBE_wt,0.013,wt%,same run: methyl sec-butyl ether at the end,"Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_51C_run6_MTBE_wt,28.78,wt%,same run: MTBE at the end,"Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 1"
+vila1994_82C_MSBE_MTBE_min,0.006,mol/mol,"methyl sec-butyl ether per MTBE at 82 C (ratios 0.99-3.47), least","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 2"
+vila1994_82C_MSBE_MTBE_max,0.023,mol/mol,"methyl sec-butyl ether per MTBE at 82 C, most","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, Table 2"
+vila1994_conventional_T_min,40,C,"conventional processes: small excess of methanol, moderate temperatures; to minimize by-products, moderate temperatures without hot spots","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, section 3.3"
+vila1994_conventional_T_max,70,C,"same, upper end","Vila, Cunill, Izquierdo, Gonzalez, Hernandez, Appl. Catal. A 117 (1994) L99-L108, doi:10.1016/0926-860X(94)85091-7, section 3.3"
+amine_fluegas_co2_pct,12,%,"CO2 in the flue gas of large coal-fired boilers, where amine scrubbing is to be applied first","Rochelle, Science 325 (2009) 1652-1654, doi:10.1126/science.1176731"
+fluegas_pressure_psia,14.7,psia,flue gas at atmospheric pressure,our assumption
+shift_co2_pct_lo,16,"% by volume, dry","CO2 in ammonia synthesis gas after high- and low-temperature shift, typical (from)","US 3947551 (Ammonia synthesis), background section"
+shift_co2_pct_hi,25,"% by volume, dry",same (to about),"US 3947551 (Ammonia synthesis), background section"
+shift_co_pct_lo,0.2,"% by volume, dry","residual CO leaving the low-temperature shift (order of, from)","US 3947551 (Ammonia synthesis), background section"
+shift_co_pct_hi,0.5,"% by volume, dry",same (to),"US 3947551 (Ammonia synthesis), background section"

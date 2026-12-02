@@ -1,0 +1,4 @@
+line,kind,kJ_per_mol_from,kJ_per_mol_to,note
+thermodynamic minimum,band,60,135,"lower edge: hold the water at activity 0.002 in the column (sets the minimum when the regenerator runs above 268 C), upper edge: release at 1 atm at 150 C (low-pressure steam) from the ethanol/THF column at 87 C. Acetone/methanol column at 74 C: 116"
+"2-cyanopyridine, reaction heat only",dashed line,104,,gas-phase dehydration of picolinamide at 310 C
+"2-cyanopyridine, regeneration as designed",solid line,435,,"vaporize 108 + reaction 104 + separate 224 (Aspen, ethanol/THF)"

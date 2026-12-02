@@ -1,0 +1,6 @@
+marker,regenerator_T_C,kJ_per_mol_water,label,colour
+"low-pressure steam (160 C, 10 K approach)",150,134.7,LP,#4D4D4D
+medium-pressure steam (184 C),174,103.1,MP,#4D4D4D
+high-pressure steam (254 C),244,66.1,HP,#4D4D4D
+"2-cyanopyridine, reaction heat only (310 C reactor)",310,104,,#D55E00 open
+"2-cyanopyridine, regeneration as designed",310,435,2-Cyanopyridine,#D55E00 filled

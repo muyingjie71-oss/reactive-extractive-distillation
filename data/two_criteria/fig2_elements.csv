@@ -1,0 +1,29 @@
+panel,element,kind,s_lo,s_hi,x_lo,x_hi,y_lo,y_hi,a,b,note
+b,one stage,law,6211.5,6211.5,,,0.1,,0.002,,alcohol lost by one stage that removes 99.8 % of the water; a = fraction of the water left
+b,ethylene oxide,"reagent, range",0.44,1,,,99.8,99.9999,,,"Weibull 1954, Brown 1960 (Supplementary Table 3)"
+b,2-cyanopyridine,"reagent, lower bound",24557,24557,,,0.0253037,0.0253037,,,"Honda 2013 (Methods); point on the law, arrow to higher selectivity"
+c,one stage,law,687.316,687.316,,,1,,0.001,,linear butenes lost by one stage that converts 99.9 % of the isobutene (US 6657090); allowed 1 % (our target); a = fraction of the isobutene left
+c,sulfonic resin,"reagent, lower bound",1123,1123,,,0.613228,0.613228,,,"macroporous sulfonic resin at 51 C, methanol in excess (Vila 1994); point on the law, arrow to higher selectivity"
+e,recovery column,"separation, y = a/z + b",,,1,34,,,0.076,0.2592,"steam of the recovery column of the DMSO process, ethanol/THF fit (Methods), US$8 per GJ; solid over the designs of 1-34 mol%, dashed outside"
+e,"recovery column, design",point,,,1,1,7.0072,7.0072,,,"Aspen design, US$8 per GJ"
+e,"recovery column, design",point,,,2,2,3.9616,3.9616,,,"Aspen design, US$8 per GJ"
+e,"recovery column, design",point,,,3,3,3.0328,3.0328,,,"Aspen design, US$8 per GJ"
+e,"recovery column, design",point,,,5,5,1.8192,1.8192,,,"Aspen design, US$8 per GJ"
+e,"recovery column, design",point,,,10,10,1.036,1.036,,,"Aspen design, US$8 per GJ"
+e,"recovery column, design",point,,,20,20,0.6448,0.6448,,,"Aspen design, US$8 per GJ"
+e,"recovery column, design",point,,,34,34,0.4776,0.4776,,,"Aspen design, US$8 per GJ"
+e,"recovery column, design",point,,,0.5,0.5,10.7856,10.7856,,,"design of the DMSO process at 0.5 mol% water (Aspen), 1348 kJ per mol"
+e,ethylene oxide,"reagent, band",,,,,37,57.7,,,"EO used once, Nov 2025 and Apr-Jun 2026 prices (Extended Data Table 1)"
+e,2-cyanopyridine,"reagent, line",,,,,3.48,3.48,,,"heat of regeneration as designed, 435 kJ per mol of water, US$8 per GJ, no nitrile lost"
+e,"ethylene oxide, break-even",break-even,,,0.13231,0.206855,37,57.7,,,water at which EO used once costs as much as the steam of the column
+e,"2-cyanopyridine, break-even",break-even,,,2.35966,2.35966,3.48,3.48,,,water at which the regeneration costs as much as the steam of the column
+e,published feeds,feed band,,,10,90,,,,,water in the feeds of the published designs
+f,deaerator,"separation, y = a/x",,,,,,,326.4,1305.6,"steam vented, 0.5 (a) and 2 (b) kg per t of water (Spirax Sarco 2007), US$7.78 per GJ, per kmol of oxygen at x ppm"
+f,sodium sulfite,"reagent, band",,,,,159,5855,,,"with the blowdown for its sulfate: shell boilers 159-943, high-pressure water-tube boilers 314-5855 US$ per kmol of oxygen (Methods)"
+f,"sodium sulfite, break-even",break-even,,,0.0557472,8.21132,159,5855,,,"oxygen at which sulfite costs as much as the steam a deaerator vents, both kinds of boiler (shell 0.35-8.2 ppm, water-tube 0.06-4.2 ppm)"
+f,after deaerator,use,,,,0.02,,,,,"oxygen a deaerator leaves, below 20 ppb (Spirax Sarco 2007); sulfite removes the rest"
+f,feed tank,use,,,2,2,,,,,"oxygen left in the feed tank of a shell boiler at 85-90 C, about 2 ppm (Spirax Sarco 2007)"
+a,column,schematic,,,,,,,2,19,relative volatility (a) and Fenske stages at total reflux (b) for the published split
+a,reaction stage,schematic,2,2,,,95.5279,95.5279,,,"one reaction stage with the same preference (selectivity 2) that removes 99.8 % of the water loses this share of the alcohol (y, %)"
+d,feed per mole removed,schematic,,,0.1,0.1,,,1000,1,moles of feed a separation handles per mole removed (a) at mole fraction z; a reagent: one mole (b)
+d,feed per mole removed,schematic,,,10,10,,,10,1,moles of feed a separation handles per mole removed (a) at mole fraction z; a reagent: one mole (b)

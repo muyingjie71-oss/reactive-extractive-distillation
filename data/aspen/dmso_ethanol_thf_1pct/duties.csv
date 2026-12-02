@@ -1,0 +1,14 @@
+label,unit,kind,duty_kW,T_in_C,T_out_C
+PART 1 best open,EDC1,condenser,-810.571,65.95,65.95
+PART 1 best open,EDC1,reboiler,1077.337,115.13,115.13
+PART 1 best open,EDC2,condenser,-943.943,56.65,56.65
+PART 1 best open,EDC2,reboiler,1126.803,173.14,173.14
+PART 1 best open,ERC,condenser,-355.231,49.27,49.27
+PART 1 best open,ERC,reboiler,243.074,142.8,142.8
+PART 1b closed,EDC1,condenser,-810.582,65.95,65.95
+PART 1b closed,EDC1,reboiler,1077.328,115.13,115.13
+PART 1b closed,EDC2,condenser,-950.346,56.65,56.65
+PART 1b closed,EDC2,reboiler,1133.186,173.13,173.13
+PART 1b closed,ERC,condenser,-355.455,49.3,49.3
+PART 1b closed,ERC,reboiler,243.347,142.8,142.8
+PART 1b closed,COOLD,heater,-309.838,142.8,46.85

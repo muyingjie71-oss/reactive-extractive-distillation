@@ -1,0 +1,21 @@
+case,rho_at_catalyst_T,selectivity_at_catalyst_T,ethanol_lost_pct,THF_purity_mol_pct
+"catalyst 10x minimum, stages 28-40",1.17e-07,8547000.0,0.03256,99.608
+"catalyst 10x minimum, stages 28-40",3.51e-07,2849000.0,0.09776,99.615
+"catalyst 10x minimum, stages 28-40",1.17e-06,854700.0,0.31721,99.581
+"catalyst 10x minimum, stages 28-40",3.51e-06,284900.0,0.86236,99.06
+"catalyst 10x minimum, stages 28-40",1.17e-05,85470.0,2.60317,97.308
+"catalyst 10x minimum, stages 28-40",3.51e-05,28490.0,6.70871,93.189
+"catalyst 10x minimum, stages 28-40",0.000117,8547.0,15.84102,84.093
+"catalyst 10x minimum, stages 28-40",0.000351,2849.0,24.26773,75.724
+"catalyst 10x minimum, stages 28-40",0.00117,854.7,28.18375,71.833
+"catalyst 10x minimum, stages 28-40",0.00351,284.9,29.21094,70.811
+"catalyst 2x minimum, stages 28-31",1.17e-07,8547000.0,0.01105,99.604
+"catalyst 2x minimum, stages 28-31",3.51e-07,2849000.0,0.03315,99.607
+"catalyst 2x minimum, stages 28-31",1.17e-06,854700.0,0.11041,99.616
+"catalyst 2x minimum, stages 28-31",3.51e-06,284900.0,0.32555,99.58
+"catalyst 2x minimum, stages 28-31",1.17e-05,85470.0,1.01666,98.913
+"catalyst 2x minimum, stages 28-31",3.51e-05,28490.0,2.78582,97.133
+"catalyst 2x minimum, stages 28-31",0.000117,8547.0,7.61606,92.291
+"catalyst 2x minimum, stages 28-31",0.000351,2849.0,15.36783,84.57
+"catalyst 2x minimum, stages 28-31",0.00117,854.7,22.40822,77.574
+"catalyst 2x minimum, stages 28-31",0.00351,284.9,25.17447,74.826

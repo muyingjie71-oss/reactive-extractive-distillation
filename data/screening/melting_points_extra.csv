@@ -1,0 +1,9 @@
+product,name,Tm,Hfus,source
+CC(C(N)=O)c1ccccc1,2-phenylpropanamide,368.85,,racemate 95.7 C (crystallography paper; par.nsf.gov/servlets/purl/10420222)
+Cc1ccc(CC(N)=O)cc1,2-(4-methylphenyl)acetamide,458.15,,185 C (ChemicalBook CAS 6212-86-8)
+NC(=O)Cc1ccccn1,2-(pyridin-2-yl)acetamide,392.15,,118-120 C (Thermo Scientific spec CAS 5451-39-8)
+Cc1ccncc1C(N)=O,4-methylnicotinamide,440.15,,167-167.5 C from ethanol (ChemicalBook CAS 7250-52-4); one vendor lists 102-105 C; higher value kept (conservative)
+COc1cccc(CC(N)=O)c1,2-(3-methoxyphenyl)acetamide,398.4,,125-125.5 C (ChemicalBook CAS 18463-71-3)
+NC(=O)Cc1ccncc1,2-(pyridin-4-yl)acetamide,418.65,,144-147 C (Thermo Scientific spec CAS 39640-62-5)
+COc1ccc(C(N)=O)cn1,6-methoxynicotinamide,452.15,,178-180 C (ChemicalBook CAS 7150-23-4)
+NC(=O)c1nccc2ccccc12,isoquinoline-1-carboxamide,443.65,,170-171 C (ChemicalBook CAS 1436-44-8)

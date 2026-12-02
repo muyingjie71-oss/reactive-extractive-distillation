@@ -1,0 +1,5 @@
+case,q_kJ_per_mol_water,breakeven_water_removal_ethanol_THF_pct,breakeven_water_removal_acetone_methanol_pct,breakeven_whole_flowsheet_heat_ethanol_THF_pct,TAC_RED_minus_DMSO_1_2_3_5_kUSD,breakeven_TAC_ethanol_THF_pct
+2-cyanopyridine as designed,435.0,2.36,1.65,6.0,+0 / +18 / +40 / +124,<1 (RED dearer at 1 %)
+reaction heat only,104.0,13.26,9.5,22.7,-24 / -30 / -31 / +5,4.7
+"Ohno 2021, Joback",121.6,10.64,7.58,20.1,-22 / -28 / -28 / +11,4.4
+"Ohno 2021, Benson",284.7,3.76,2.64,9.2,-11 / -4 / +8 / +70,2.4

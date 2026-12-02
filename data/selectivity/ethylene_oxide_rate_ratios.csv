@@ -1,0 +1,16 @@
+compound,catalyst,temperature_C,quantity,value,source
+water,none,100,distribution constant c (first product/starting compound),2.5,Weibull 1954 Table 1 expt 3
+water,"CO2, 1 atm",105,distribution constant c,2.5,Weibull 1954 Table 1 expt 2
+water,oxalic acid,85,distribution constant c,1.9,Weibull 1954 Table 1 expt 1
+water,sulfuric acid,,distribution constant c,1.66,"Weibull 1954, data of Matignon et al."
+water,sodium carbonate,85,distribution constant c,5.5,Weibull 1954 Table 1 expt 4
+water,sodium hydroxide,85,distribution constant c,13,Weibull 1954 Table 1 expt 5
+methanol,none,various,distribution constant c,0.55,"Weibull 1954, data of Natta and Simonetta"
+ethanol,sodium ethoxide,65,distribution constant c,2.2,Weibull 1954 Table 1 expts 7 and 8
+ethylene glycol,sodium,85,distribution constant c,1,Weibull 1954 Table 1 expt 6
+ethylglycol,sodium,65,distribution constant c,1,Weibull 1954 Table 1 expt 9
+water,sodium hydroxide,25,"rate constant, L min-1 mol-2",0.000126,Weibull 1954 Table 3
+ethanol,sodium hydroxide,25,"rate constant, L min-1 mol-2",0.00129,Weibull 1954 Table 3
+methanol over water,none,,"rate ratio per molecule, c_water/(2 c_methanol)",2.27,"derived, oxyethylene-bound hydroxyls react alike (Weibull 1954)"
+ethanol over water,acid,25,rate ratio per molecule,1.0,Brown 1960: glycol/2-ethoxyethanol about equal to water/ethanol
+ethanol over water,base,,"rate ratio per molecule, c_water/(2 c_ethanol)",2.95,"derived, Weibull 1954 (catalysts differ)"

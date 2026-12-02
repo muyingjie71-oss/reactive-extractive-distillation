@@ -1,0 +1,5 @@
+job,total_kUSD_per_yr,equipment_kUSD_per_yr,heat_kUSD_per_yr,hot_utility_kW,note
+First column,365.53,132.44,233.09,1000.9,1 % value 368.3 + recomputed 365.3 - 368.1
+Alcohol column,513.96,190.75,323.1,1317.5,1 % value 476.1 + recomputed 515.6 - 477.7
+Water removal,155.23,73.92,81.31,315.9,1 % value 139.4 + recomputed 155.8 - 139.9
+all,1034.7,397.1,637.5,2634.3,loop closed

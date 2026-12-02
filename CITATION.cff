@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the paper."
+title: "Reactive extractive distillation: data and code"
+type: dataset
+authors:
+  - family-names: Liu
+    given-names: Congchao
+    affiliation: School of Chemical Engineering, East China University of Science and Technology
+    email: congchao.liu@mail.ecust.edu.cn
+  - family-names: Mu
+    given-names: Yingjie
+    affiliation: Applied Chemistry Program, Graduate School of Science and Technology, Meiji University
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - reactive extractive distillation
+  - extractive distillation
+  - water removal
+  - process design
+  - total annual cost
+  - Aspen Plus
+preferred-citation:
+  type: article
+  title: "Reactive extractive distillation needs near-perfect reagent selectivity and almost dry feeds"
+  authors:
+    - family-names: Liu
+      given-names: Congchao
+      affiliation: School of Chemical Engineering, East China University of Science and Technology
+    - family-names: Mu
+      given-names: Yingjie
+      affiliation: Applied Chemistry Program, Graduate School of Science and Technology, Meiji University

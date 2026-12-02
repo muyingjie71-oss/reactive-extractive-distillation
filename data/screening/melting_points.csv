@@ -1,0 +1,35 @@
+product,name,cas,Tm,Hfus
+C=C(C)C(N)=O,methacrylamide,79-39-0,383.15,10322.0
+C=CC(N)=O,acrylamide,79-06-1,357.15,9042.0
+C=O,formaldehyde,50-00-0,181.15,
+CC(=O)O,acetic acid,64-19-7,289.85,11730.0
+CC(C)(C)O,tert-butanol,75-65-0,298.35,6700.0
+CC(C)=O,acetone,67-64-1,178.35,5770.0
+CC(C)C(N)=O,isobutyramide,563-83-7,401.15,9389.0
+CC(C)O,isopropanol,67-63-0,183.65,5410.0
+CC(C=O)CO,"propanal, 3-hydroxy-2-methyl-",38433-80-6,222.66,8970.0
+CC(N)=O,acetamide,60-35-5,353.65,15590.0
+CC(O)CC=O,3-Hydroxybutanal,107-89-1,222.66,8970.0
+CC(O)CO,"1,2-propanediol",57-55-6,213.15,8179.0
+CCC(=O)O,propionic acid,79-09-4,252.15,10660.0
+CCC(C)(C)O,2-methyl-2-butanol,75-85-4,264.05,4460.0
+CCC(C)O,2-butanol,78-92-2,158.15,5970.0
+CCC(N)=O,propionamide,79-05-0,352.8,10322.0
+CCC(O)CO,"1,2-butanediol",584-03-2,223.15,10769.0
+CCCC(N)=O,butyramide,541-35-5,388.05,12912.0
+CCOC=O,ethyl formate,109-94-4,192.65,
+COC=O,methyl formate,107-31-3,173.15,
+N#CCCCCC(N)=O,,,,
+NC(=O)c1ccccc1,benzamide,55-21-0,401.15,19500.0
+NC(=O)c1cccnc1,nicotinamide,98-92-0,403.15,23200.0
+O=C(O)C=CC(=O)O,,,,
+O=C(O)CCC(=O)O,succinic acid,110-15-6,460.65,32400.0
+O=C(O)c1ccccc1C(=O)O,phthalic acid,88-99-3,503.15,30414.0
+O=C=O,carbon dioxide,124-38-9,216.65,9020.0
+O=CCCO,3-hydroxypropanal,2134-29-4,226.39,9903.0
+O=CO,formic acid,64-18-6,281.45,12680.0
+OC1CCCCC1,cyclohexanol,108-93-0,297.15,1780.0
+OCC(O)CCl,"3-chloro-1,2-propanediol",96-24-2,233.15,12376.0
+OCC(O)CO,glycerol,56-81-5,291.15,18300.0
+OCC(O)c1ccccc1,styrene glycol,93-56-1,340.65,15170.0
+OCCO,ethylene glycol,107-21-1,260.15,9960.0

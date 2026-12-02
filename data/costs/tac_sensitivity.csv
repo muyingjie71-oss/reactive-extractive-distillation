@@ -1,0 +1,14 @@
+mixture,feed_water_mol_pct,case,kUSD_per_yr,to_DMSO,range
+ethanol/THF,1,hypothetical liquid amide,954.9,0.971,
+ethanol/THF,1,sensitivity range of RED/DMSO,,,0.994-1.077
+ethanol/THF,2,hypothetical liquid amide,1008.4,0.987,
+ethanol/THF,2,sensitivity range of RED/DMSO,,,1.011-1.098
+ethanol/THF,3,hypothetical liquid amide,1045.9,1.01,
+ethanol/THF,3,sensitivity range of RED/DMSO,,,1.033-1.123
+acetone/methanol,2,"hypothetical liquid amide (0.6 atm, pressure not optimised)",,1.058,
+acetone/methanol,1,water as entrainer,1306,,
+acetone/methanol,2,water as entrainer,1295,,
+acetone/methanol,3,water as entrainer,1297,,
+acetone/methanol,5,water as entrainer,1270,,
+acetone/methanol,10,water as entrainer,1209,,
+acetone/methanol,2,sensitivity range of RED/DMSO,,,1.030-1.203

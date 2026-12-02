@@ -1,0 +1,28 @@
+label,unit,kind,duty_kW,T_in_C,T_out_C
+PART 1 open,EDC1,condenser,-862.173,65.95,65.95
+PART 1 open,EDC1,reboiler,1075.523,109.93,109.93
+PART 1 open,EDC2,condenser,-1101.173,56.65,56.65
+PART 1 open,EDC2,reboiler,1314.464,164.77,164.77
+PART 1 open,ERC,condenser,-402.745,53.2,53.2
+PART 1 open,ERC,reboiler,315.893,142.8,142.8
+PART 2 closed,EDC1,condenser,-862.374,65.95,65.95
+PART 2 closed,EDC1,reboiler,1075.71,109.93,109.93
+PART 2 closed,EDC2,condenser,-1104.222,56.65,56.65
+PART 2 closed,EDC2,reboiler,1317.498,164.76,164.76
+PART 2 closed,ERC,condenser,-402.689,53.2,53.2
+PART 2 closed,ERC,reboiler,315.877,142.8,142.8
+PART 2 closed,COOLD,heater,-313.751,142.8,46.85
+PART 3 end (purge 0),EDC1,condenser,-862.37,65.95,65.95
+PART 3 end (purge 0),EDC1,reboiler,1075.706,109.93,109.93
+PART 3 end (purge 0),EDC2,condenser,-1104.222,56.65,56.65
+PART 3 end (purge 0),EDC2,reboiler,1317.498,164.76,164.76
+PART 3 end (purge 0),ERC,condenser,-402.712,53.2,53.2
+PART 3 end (purge 0),ERC,reboiler,315.892,142.8,142.8
+PART 3 end (purge 0),COOLD,heater,-313.733,142.79,46.85
+FINAL closed,EDC1,condenser,-862.374,65.95,65.95
+FINAL closed,EDC1,reboiler,1075.71,109.93,109.93
+FINAL closed,EDC2,condenser,-1104.222,56.65,56.65
+FINAL closed,EDC2,reboiler,1317.498,164.76,164.76
+FINAL closed,ERC,condenser,-402.689,53.2,53.2
+FINAL closed,ERC,reboiler,315.877,142.8,142.8
+FINAL closed,COOLD,heater,-313.751,142.8,46.85
