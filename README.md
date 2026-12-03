@@ -2,6 +2,8 @@
 
 Data and code for the paper *Reactive extractive distillation needs near-perfect reagent selectivity and almost dry feeds*.
 
+Version 1.0.0, the version that the paper describes, is archived at Zenodo: https://doi.org/10.5281/zenodo.24756556.
+
 Reactive extractive distillation (RED) removes the water of a solvent mixture with a reagent that consumes it, in place of the recovery column of extractive distillation. The paper finds that RED can outperform extractive distillation only when the reagent reacts with water thousands of times faster than with the alcohol and when the feed is almost dry. The files compare two processes for feeds of ethanol/THF and acetone/methanol with water: extractive distillation with dimethyl sulfoxide (called the DMSO process below) and RED with 2-cyanopyridine as the reagent. This repository holds the numbers behind every figure and table, the scripts that draw the figures and the scripts that compute the derived numbers.
 
 ## Contents
@@ -114,3 +116,5 @@ The code is under the MIT licence (`LICENSE`). The data and figures are under th
 ## Citation
 
 Please cite the paper. `CITATION.cff` gives the details.
+
+To cite the data and code, cite version 1.0.0: Liu, C. & Mu, Y. Reactive extractive distillation: data and code. Zenodo https://doi.org/10.5281/zenodo.24756556 (2026).

@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use these data or this code, please cite the paper."
 title: "Reactive extractive distillation: data and code"
 type: dataset
+doi: 10.5281/zenodo.24756556
+version: 1.0.0
 authors:
   - family-names: Liu
     given-names: Congchao
