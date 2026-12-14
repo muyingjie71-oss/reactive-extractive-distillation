@@ -117,4 +117,4 @@ The code is under the MIT licence (`LICENSE`). The data and figures are under th
 
 Please cite the paper. `CITATION.cff` gives the details.
 
-To cite the data and code, cite version 1.0.0: Liu, C. & Mu, Y. Reactive extractive distillation: data and code. Zenodo https://doi.org/10.5281/zenodo.24756556 (2026).
+To cite the data and code, cite version 1.0.0: Liu, C., Li, G. & Mu, Y. Reactive extractive distillation: data and code. Zenodo https://doi.org/10.5281/zenodo.24756556 (2026).
