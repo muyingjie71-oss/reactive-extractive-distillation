@@ -9,6 +9,9 @@ authors:
     given-names: Congchao
     affiliation: School of Chemical Engineering, East China University of Science and Technology
     email: congchao.liu@mail.ecust.edu.cn
+  - family-names: Li
+    given-names: Gen
+    affiliation: School of Chemical Engineering, East China University of Science and Technology
   - family-names: Mu
     given-names: Yingjie
     affiliation: Applied Chemistry Program, Graduate School of Science and Technology, Meiji University
@@ -28,6 +31,9 @@ preferred-citation:
   authors:
     - family-names: Liu
       given-names: Congchao
+      affiliation: School of Chemical Engineering, East China University of Science and Technology
+    - family-names: Li
+      given-names: Gen
       affiliation: School of Chemical Engineering, East China University of Science and Technology
     - family-names: Mu
       given-names: Yingjie
